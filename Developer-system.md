@@ -5,10 +5,13 @@ Here is a list of all the things you need to build the different parts of the sy
 | :--------- | :---- | :-------------- |
 | water pump | $16   | http://www.ebay.com/itm/DC-12V-80PSI-4-5L-Min-Diaphragm-Water-Self-Priming-Pump-High-Pressure-Car-BOAT-/401047803047?hash=item5d604fd4a7:g:59IAAOSwYaFWgkjW |
 | connectors and pressure gauge | $13 | http://www.ebay.com/itm/Tap-Water-Pressure-Test-With-Oil-Pressure-Gauge-16MPa-For-Water-Purifiers-1-2-/251399603152?hash=item3a889583d0:g:-gYAAMXQlgtSpX2E |
-| solenoid valve | $5 | http://www.ebay.com/itm/New-Water-Solenoid-Electric-Valve-For-Water-Air-N-C-12V-DC-1-2-Normally-Closed-/141640303872?hash=item20fa6b8500:g:6OoAAOSwcwhVMJU~ |
+| 3 way tube connector | $4 | http://www.ebay.com/itm/5PCS-1-4-3-Way-Union-Tee-Push-Fit-Quick-Connect-RO-Reverse-Osmosis-Water-Filter-/321804643501?hash=item4aed0d2cad:g:1YkAAOSw8aNXGfWT |
+| elbow tube connector | $5 | http://www.ebay.com/itm/10-pcs-1-4-x1-4-Push-Fit-Elbow-Tube-Quick-Connect-RO-Water-Reverse-Osmosis-/161368191031?hash=item25924b3037:g:2ywAAOSwRgZTxd4s |
+| PET connector | $2 | http://www.ebay.com/itm/401045944853 |
+| PET connector screw nut | $1 | http://www.ebay.com/itm/170871083180 |
+| solenoid valve | $5 | http://www.ebay.com/itm/DC-12V-1-4-Inlet-Feed-Water-Quick-Connect-Solenoid-Valve-for-RO-Reverse-Osmosis-/131552412253?hash=item1ea122825d:g:6QsAAOSwDNdVnMke |
 | brass misting nozzles | $8 | http://www.ebay.com/itm/Brass-Misting-Nozzles-for-Cooling-System-0-012-0-3-mm-10-24-UNC-Garden-/251630116756?var=550532911585&hash=item3a9652df94:m:m_QUvZRcaxHUcKlIjZhn04A |
 | tubing | $2/m | http://www.ebay.com/itm/1-4-Water-Filter-Pipe-Tubing-for-Fridge-RO-Aquarium-/231814240620?hash=item35f934996c:m:mkBEAUm4Oh7WFqb0RCI8X4Q |
-| 3d-printed PET connector | - | The stl-file can be found in the "3d-printing" folder |
 | 3d-printed water filter | - | I've lost the file and will need to make a new one |
 
 ### Water pump
@@ -26,8 +29,8 @@ Works as intended, you'll need about 4 of them.
 ### Tubing
 1/4" to be compatible with our connectors and need to be able to hold at least 0.5MPa of pressure.
 
-### 3d-printed PET connector
+### 3d-printed PET connector (deprecated)
 This system uses soda bottles (1.5L as standard) as the pressure container since they are readily available all over the world, can easily hold 0.5MPa of pressure, and can be recycled about every sixth month instead of cleaned. All you need is access to a 3d printer that prints in ABS and some acetone, we'll get to that later.
 
-### 3d-printed water filter
+### 3d-printed water filter (deprecated)
 Since the nozzles are sensitive to larger particles we need to have a filter at the reservoir. I have found that you can get a way with using a simple sponge that you can buy from the supermarket and just print a case for it.
