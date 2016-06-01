@@ -15,7 +15,7 @@ Here is a list of all the things you need to build the different parts of the sy
 | 3d-printed water filter | - | I've lost the file and will need to make a new one |
 
 ### Water pump
-There are a lot of different pumps that you can choose from. The important thing is that you pick one that is between 0.5-0.8MPa of pressure, runs on 12V, and that turns itself of after it reaches the target pressure.  The type of pump suitable for this is the "High Pressure Diaphragm Water Self Priming Pump". Another aspect of the pump is the connector on which you attach the water tube. The one I bought back in 2013 (PROPUMPs FLO-2202A) can no longer be found on eBay, which isn't that big of a problem since it is very loud and the connectors are bad since you need to attach them with tube clamps. When I find a better pump I'll update the wiki but this will have to do for now.
+There are a lot of different pumps that you can choose from. The important thing is that you pick one that is between 0.5-0.8MPa of pressure, runs on 12V, and that turns itself of after it reaches the target pressure.  The type of pump suitable for this is the "High Pressure Diaphragm Water Self Priming Pump". Another aspect of the pump is the connector on which you attach the water tube. The one I bought back in 2013 (PROPUMPs FLO-2202A) can no longer be found on ebay, which isn't that big of a problem since it is very loud and the connectors are bad since you need to attach them with tube clamps. When I find a better pump I'll update the wiki but this will have to do for now.
 
 ### Connectors and pressure gauge
 This is a neat kit with a pressure gauge and a few very useful connectors that we will use to connect our high pressure system to the spay nozzles responsible for making the aerosol. The connectors are so good that I think I'll try to build the whole system with them later on. Can be found on ebay by searching for "Push Fit Tube Quick Connect 1/4"", the connectors and tubes will be kept to 1/2" and 1/4".
@@ -34,3 +34,16 @@ This system uses soda bottles (1.5L as standard) as the pressure container since
 
 ### 3d-printed water filter (deprecated)
 Since the nozzles are sensitive to larger particles we need to have a filter at the reservoir. I have found that you can get a way with using a simple sponge that you can buy from the supermarket and just print a case for it.
+
+## Electronics/On-line-sensors(probes)
+| Component  | Price | Can be found at |
+| :--------- | :---- | :-------------- |
+| pH probe | $8 | http://www.ebay.com/itm/Aquarium-Hydroponic-PH-Controller-Electrode-Probe-BNC-Connector-Meter-Sensor-/141975967592?hash=item210e6d5768 |
+| MinipH pH interface | $25 | https://www.sparkyswidgets.com/product/miniph/ |
+| DHT11 Temperature and Relative Humidity Sensor | $2 | http://www.ebay.com/itm/New-DHT11-Temperature-and-Relative-Humidity-Sensor-Module-for-arduino/381374423685?_trksid=p2047675.c100005.m1851&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D36896%26meid%3D5823a2de156d475abc8ed73c9a075b63%26pid%3D100005%26rk%3D1%26rkt%3D6%26sd%3D310670497097 |
+
+## Nutrient solution
+| Component  | Price | Can be found at |
+| :--------- | :---- | :-------------- |
+|  EC sensor | $6 | http://www.ebay.com/itm/Digital-Hydroponics-EC-Conductivity-Tester-Meter-Water-Quality-Pool-New-/282035563858?hash=item41aaa12d52 |
+| pH sensor | $10 | http://www.ebay.com/itm/1X-Water-Digital-pH-Meter-Pocket-Tester-Pool-Measure-Pen-SPA-Aquarium-Test-Kit-/271960735463?hash=item3f521f7ee7 |
