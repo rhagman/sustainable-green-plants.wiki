@@ -31,6 +31,7 @@ Works as intended, you'll need about 4 of them.
 ## Electronics/On-line-sensors(probes)
 | Component  | Price | Can be found at |
 | :--------- | :---- | :-------------- |
+| micro-controller | $2.76 | https://www.aliexpress.com/item/D1-mini-Mini-NodeMcu-4M-bytes-Lua-WIFI-Internet-of-Things-development-board-based-ESP8266-by/32630518881.html |
 | pH probe | $8 | http://www.ebay.com/itm/Aquarium-Hydroponic-PH-Controller-Electrode-Probe-BNC-Connector-Meter-Sensor-/141975967592?hash=item210e6d5768 |
 | MinipH pH interface | $25 | https://www.sparkyswidgets.com/product/miniph/ |
 | DHT11 Temperature and Relative Humidity Sensor | $2 | http://www.ebay.com/itm/New-DHT11-Temperature-and-Relative-Humidity-Sensor-Module-for-arduino/381374423685?_trksid=p2047675.c100005.m1851&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D36896%26meid%3D5823a2de156d475abc8ed73c9a075b63%26pid%3D100005%26rk%3D1%26rkt%3D6%26sd%3D310670497097 |
