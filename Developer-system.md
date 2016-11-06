@@ -3,7 +3,7 @@ Here is a list of all the things you need to build the different parts of the sy
 ## Irrigation
 | Component  | Price | Can be found at |
 | :--------- | :---- | :-------------- |
-| water pump | $16   | http://www.ebay.com/itm/DC-12V-80PSI-4-5L-Min-Diaphragm-Water-Self-Priming-Pump-High-Pressure-Car-BOAT-/401047803047?hash=item5d604fd4a7:g:59IAAOSwYaFWgkjW |
+| water pump | $15   | http://www.ebay.com/itm/DC-12V-45W-0142-Motor-High-Pressure-Diaphragm-Water-Self-Priming-Pump-4L-Min-/400758361869?hash=item5d4f0f4f0d:g:VBYAAOSwEK9T6vwq&vxp=mtr |
 | connectors and pressure gauge | $13 | http://www.ebay.com/itm/Tap-Water-Pressure-Test-With-Oil-Pressure-Gauge-16MPa-For-Water-Purifiers-1-2-/251399603152?hash=item3a889583d0:g:-gYAAMXQlgtSpX2E |
 | 3 way tube connector | $4 | http://www.ebay.com/itm/5PCS-1-4-3-Way-Union-Tee-Push-Fit-Quick-Connect-RO-Reverse-Osmosis-Water-Filter-/321804643501?hash=item4aed0d2cad:g:1YkAAOSw8aNXGfWT |
 | elbow tube connector | $5 | http://www.ebay.com/itm/10-pcs-1-4-x1-4-Push-Fit-Elbow-Tube-Quick-Connect-RO-Water-Reverse-Osmosis-/161368191031?hash=item25924b3037:g:2ywAAOSwRgZTxd4s |
