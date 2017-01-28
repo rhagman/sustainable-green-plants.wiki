@@ -17,7 +17,7 @@ Here is a list of all the things you need to build the different parts of the sy
 | :--------- | :---- | :-------------- |
 | water pump | 15USD | http://www.ebay.com/itm/DC-12V-45W-0142-Motor-High-Pressure-Diaphragm-Water-Self-Priming-Pump-4L-Min-/ |
 | solenoid valve | 5USD | http://www.ebay.com/itm/DC-12V-1-4-Inlet-Feed-Water-Quick-Connect-Solenoid-Valve-for-RO-Reverse-Osmosis-/ |
-| tubing | 1USD/m | http://www.ebay.com/itm/1-4-Water-Filter-Pipe-Tubing-for-Fridge-RO-Aquarium-/ |
+| tubing | 2USD/m | http://www.ebay.com/itm/1-4-Water-Filter-Pipe-Tubing-for-Fridge-RO-Aquarium-/ |
 | 3 way tube connector | 4USD | http://www.ebay.com/itm/5PCS-1-4-3-Way-Union-Tee-Push-Fit-Quick-Connect-RO-Reverse-Osmosis-Water-Filter-/ |
 | elbow tube connector | 5USD | http://www.ebay.com/itm/10-pcs-1-4-x1-4-Push-Fit-Elbow-Tube-Quick-Connect-RO-Water-Reverse-Osmosis-/ |
 | PET connector | 1.8USD | http://www.ebay.com/itm/4PCS-BSP-1-4-6mm-Straight-Male-Push-in-Fitting-Pneumatic-PU-Hose-Connectors-MF-/ |
