@@ -6,6 +6,7 @@
 * 4 PET connector
 * 2 PET connector screw nut
 * 2 PET connector bushing
+* 1 pressure gauge
 * 2 reducer (4->8mm)
 * 2 reducer (8->12mm)
 * 1 solenoid valve
