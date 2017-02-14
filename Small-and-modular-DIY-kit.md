@@ -1,14 +1,31 @@
 # Basic kit
-What you need:
-* 1 water pump
-* 1 solenoid valve
-* 5m tubing (1/4")
-* 7 tee tube connector (1/4")
+## Aeroponics box
+* 2 ball valve quick connector
 * 6 elbow tube connector (1/4")
-* 1 PET connector
-* 1 PET connector screw nut
+* 1 micro-controller + power supply
+* 4 PET connector
+* 2 PET connector screw nut
+* 2 PET connector bushing
+* 2 reducer (4->8mm)
+* 2 reducer (8->12mm)
+* 1 solenoid valve
+* 5 tee tube connector (1/4")
+* 0.08m tubing (8mm)
+* 0.08m tubing (1/2")
+* 2m tubing (1/4")
+* 1 water pump
+* 1 white box from IKEA
+
+## Vase
 * 5 brass misting nozzles
-* 1 micro-controller
+* 6 tee tube connector (1/4")
+* 10 elbow tube connector (1/4")
+* 3m tubing (1/4")
+* 1 sponge
+* 2 cable ties
+* 2 bulkhead connector (1/4")
+* 1 flower box (1m)
+* 1 styrofoam (1x0.2m)
 
 # List of materials
 Here is a list of all the things you need to build the different parts of the system. Note that the wiki page is incomplete and a work in progress and that more information will be added.
