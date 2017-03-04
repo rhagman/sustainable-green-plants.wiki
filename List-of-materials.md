@@ -9,10 +9,14 @@ Here is a list of all the things you need to build the different parts of the sy
 | tubing (8mm(5/16")) black | USD 1/m | [ebay](http://www.ebay.com/itm/Pneumatic-Push-In-Fittings-for-Air-Water-Hose-Tube-Stem-Equal-Connector-4-12mm-/191149151018?var=&hash=item0) |
 | tubing (6mm(1/4")) white | USD 1/m | [ebay](http://www.ebay.com/itm/1-4-5m-Meters-15ft-Tube-Tubing-Hose-Pipe-for-RO-Water-Filter-System-white-PE-/131073862874?hash=item1e849c6cda:g:jgkAAOxy63FSsXiB) |
 | tubing (6mm(1/4")) black | USD 1/m | [ebay](http://www.ebay.com/itm/garden-patio-water-misting-cooling-system-sprinkler-nozzle-micro-irrigation-set/291518159407?hash=item43dfd61a2f) |
-| 3 way tube connector | USD 4 | [ebay](http://www.ebay.com/itm/5PCS-1-4-3-Way-Union-Tee-Push-Fit-Quick-Connect-RO-Reverse-Osmosis-Water-Filter-/321804643501?hash=item4aed0d2cad:g:1YkAAOSw8aNXGfWT) |
-| elbow tube connector | USD 5 | [ebay](http://www.ebay.com/itm/10-pcs-1-4-x1-4-Push-Fit-Elbow-Tube-Quick-Connect-RO-Water-Reverse-Osmosis-/161368191031?hash=item25924b3037:g:2ywAAOSwRgZTxd4s) |
-| PET connector | USD 2 | [ebay](http://www.ebay.com/itm/401045944853) |
-| PET connector screw nut | USD 5 | [ebay](http://www.ebay.com/itm/1-4BSP-Female-Thread-Brass-Pipe-Fitting-Hex-Lock-Nut-10pcs-/252218810462?hash=item3ab969a05e:g:WKUAAOSwxp9W6PGI) |
+| 3 way tube connector | USD 3 (10 items) | [ebay](http://www.ebay.com/itm/10pcs-1-4-Male-Tee-Union-Quick-Connector-Fitting-Water-Reverse-Osmosis-Filter-/182036099777?hash=item2a623272c1:g:zLoAAOSw3v5YtXT5) |
+| elbow tube connector | USD 3 (10 items) | [ebay](http://www.ebay.com/itm/10pcs-1-4-Tube-90-Elbow-Quick-Connect-for-Reverse-Osmosis-Water-Fittings-/231531620310?hash=item35e85c27d6:g:2ngAAOSwqu9VLIYb) |
+| ball valve switch | USD 4 (5 items) | [ebay](http://www.ebay.com/itm/5x-OD-Tube-1-4-6mm-Ball-Valve-Quick-Connect-Shut-off-Switch-for-Water-Purifier-/381243102306?hash=item58c3dc1462) |
+| PET straight push in fitting | USD 2 (4 items) | [ebay](http://www.ebay.com/itm/401045944853) |
+| PET elbow push in fitting | USD 5 (5 items) | [ebay](http://www.ebay.com/itm/5pc-Pneumatic-6mm-Tube-to-1-4-BSP-Male-Thread-Elbow-Connector-Push-In-Fitting-/282037876264?hash=item41aac47628) |
+| PET straight push in fitting and screw nut (5 items) | USD 3 | [ebay](http://www.ebay.com/itm/Various-Pneumatic-Fittings-Air-Valve-Water-Hose-Tube-Pipe-Connector-Joiner-New-/222350504126?var=&hash=item33c51f70be) |
+| PET hex lock nut | USD 5 (10 items) | [ebay](http://www.ebay.com/itm/1-4BSP-Female-Thread-Brass-Pipe-Fitting-Hex-Lock-Nut-10pcs-/252218810462?hash=item3ab969a05e:g:WKUAAOSwxp9W6PGI) |
+| PET bushing | USD 3 (2 items) | [ebay](http://www.ebay.com/itm/2PCS-3-8-Male-1-4-Female-Bushing-Length-12mm-Brass-Pipe-Fitting-Connector-/322336269157?hash=item4b0cbd2365:g:FyEAAOSwA3dYM9RI) |
 | brass misting nozzles | USD 8 | [ebay](http://www.ebay.com/itm/Brass-Misting-Nozzles-for-Cooling-System-0-012-0-3-mm-10-24-UNC-Garden-/251630116756?var=550532911585&hash=item3a9652df94:m:m_QUvZRcaxHUcKlIjZhn04A) |
 | connectors and pressure gauge | USD 13 | [ebay](http://www.ebay.com/itm/Tap-Water-Pressure-Test-With-Oil-Pressure-Gauge-16MPa-For-Water-Purifiers-1-2-/251399603152?hash=item3a889583d0:g:-gYAAMXQlgtSpX2E) |
 
