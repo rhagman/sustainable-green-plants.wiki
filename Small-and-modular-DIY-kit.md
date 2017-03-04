@@ -1,4 +1,8 @@
 # Basic kit
+In the table below you'll find all the items needed to build the *Small and modular DIY kit*. The table shows the description of the item, quantity of how much or how many of each item you need and a link that goes to the site where I got the items from.
+
+The table is divided into three main sections: `irrigation`, `electronics`, `sensors` and `tools`. All of the irrigation items are for the parts handling liquids. The irrigation items can be found in the ebay link which takes you to a collection containing the items. You will have to put in the amount yourself tough, since ebay did not have support for that functionality. The excluded items are assumed that you can find by yourself or that you already have them. The goal for the *Basic kit* is to be as easy as possible. It is made up by an aeroponics container and a vase in which you grow vegetables.
+
 |    Description                         | Quantity | Link |
 | ---                                    | ---      | :---: |
 | Aeroponics container                   | 1        | [ikea](http://www.ikea.com/se/sv/catalog/products/60280205/) |
@@ -25,11 +29,21 @@
 | sponge                                 | 2        | excluded |
 | cable ties                             | 4        | excluded |
 | **electronics**                        |          |          |
-| micro-controller + power supply        | 1        |         |
-| 12V 4A power supply                    | 1        |         |
-| cables                                 | 1m       |         |
-| resistor                               | 2        |         |
-| MOSFET transistor                      | 2        |         |
-| breadboard/pcb                         | 2        |         |
-| **sensors**                            |          |         |
-| manual pressure gauge                  | 1        | [ebay](http://www.ebay.com/cln/robinhagman/small-and-modular-diy-kit/383550335019) |
+| micro-controller + power supply        | 1        | excluded |
+| 12V 4A power supply                    | 1        | excluded |
+| cables                                 | 1m       | excluded |
+| resistor                               | 2        |          |
+| MOSFET transistor                      | 2        |          |
+| breadboard/pcb                         | 2        |          |
+| **sensors**                            |          |          |
+| pressure gauge                         | 1        | [ebay](http://www.ebay.com/cln/robinhagman/small-and-modular-diy-kit/383550335019) |
+| **tools**                              |          |          |
+| pen                                    | 1        | excluded |
+| knife                                  | 1        | excluded |
+| drilling machine                       | 1        | excluded |
+| wrench                                 | 2        | excluded |
+| soldering iron                         | 1        | excluded |
+| solder                                 | 1        | excluded |
+| shrink tubing                          | 1        | excluded |
+| aluminum foil                          | 1        | excluded |
+| PET bottle                             | 2        | excluded |
