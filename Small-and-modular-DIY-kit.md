@@ -1,7 +1,7 @@
 # Basic kit
 In the table below you'll find all the items needed to build the *Small and modular DIY kit*. The table shows the description of the item, quantity of how much or how many of each item you need and a link that goes to the site where I got the items from.
 
-The table is divided into three main sections: `irrigation`💧 , `electronics`⚡️ , `sensors`🔍 and `tools`🛠 . All of the irrigation items are for the parts handling liquids. The irrigation items can be found in the ebay link which takes you to a collection containing the items. You will have to put in the amount yourself tough, since ebay did not have support for that functionality. The excluded items are assumed that you can find by yourself or that you already have them. The goal for the *Basic kit* is to be as easy as possible. It is made up by an aeroponics container and a vase in which you grow vegetables.
+The table is divided into four main sections: `irrigation`💧 , `electronics`⚡️ , `sensors`🔍 and `tools`🛠 . All of the irrigation items are for the parts handling liquids. The irrigation items can be found in the ebay link which takes you to a collection containing the items. You will have to put in the amount yourself tough, since ebay did not have support for that functionality. The excluded items are assumed that you can find by yourself or that you already have them. The goal for the *Basic kit* is to be as easy as possible. It is made up by an aeroponics container and a vase in which you grow vegetables.
 
 |    Description                         | Quantity | Link |
 | ---                                    | ---      | :---: |
