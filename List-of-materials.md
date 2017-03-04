@@ -5,7 +5,8 @@ Here is a list of all the things you need to build the different parts of the sy
 | :--------- | :---- | :-------------- |
 | water pump | USD 15 | [ebay](http://www.ebay.com/itm/DC-12V-45W-0142-Motor-High-Pressure-Diaphragm-Water-Self-Priming-Pump-4L-Min-/400758361869?hash=item5d4f0f4f0d:g:VBYAAOSwEK9T6vwq&vxp=mtr) |
 | solenoid valve | USD 5 | [ebay](http://www.ebay.com/itm/DC-12V-1-4-Inlet-Feed-Water-Quick-Connect-Solenoid-Valve-for-RO-Reverse-Osmosis-/131552412253?hash=item1ea122825d:g:6QsAAOSwDNdVnMke) |
-| tubing | USD 2/m | [ebay](http://www.ebay.com/itm/1-4-Water-Filter-Pipe-Tubing-for-Fridge-RO-Aquarium-/231814240620?hash=item35f934996c:m:mkBEAUm4Oh7WFqb0RCI8X4Q) |
+| tubing (6mm(1/4")) | USD 1/m | [ebay](http://www.ebay.com/itm/1-4-5m-Meters-15ft-Tube-Tubing-Hose-Pipe-for-RO-Water-Filter-System-white-PE-/131073862874?hash=item1e849c6cda:g:jgkAAOxy63FSsXiB) |
+| tubing (6mm(1/4")) | USD 1/m | [ebay](http://www.ebay.com/itm/garden-patio-water-misting-cooling-system-sprinkler-nozzle-micro-irrigation-set/291518159407?hash=item43dfd61a2f) |
 | 3 way tube connector | USD 4 | [ebay](http://www.ebay.com/itm/5PCS-1-4-3-Way-Union-Tee-Push-Fit-Quick-Connect-RO-Reverse-Osmosis-Water-Filter-/321804643501?hash=item4aed0d2cad:g:1YkAAOSw8aNXGfWT) |
 | elbow tube connector | USD 5 | [ebay](http://www.ebay.com/itm/10-pcs-1-4-x1-4-Push-Fit-Elbow-Tube-Quick-Connect-RO-Water-Reverse-Osmosis-/161368191031?hash=item25924b3037:g:2ywAAOSwRgZTxd4s) |
 | PET connector | USD 2 | [ebay](http://www.ebay.com/itm/401045944853) |
