@@ -47,3 +47,5 @@ The table is divided into three main sections: `irrigation`💧 , `electronics`�
 | shrink tubing                          | 1        | excluded |
 | aluminum foil                          | 1        | excluded |
 | PET bottle                             | 2        | excluded |
+
+Instructions on how to put all of this together can be found on [imgur](http://imgur.com/user/SGPlants/submitted). 🚧 
