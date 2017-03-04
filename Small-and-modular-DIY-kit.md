@@ -1,8 +1,8 @@
 # Basic kit
 |    Description                         | Quantity | Link |
 | ---                                    | ---      | :---: |
-| Aeroponics box                         | 1        | [ikea](http://www.ikea.com/se/sv/catalog/products/70323110/) |
-| **irrigation**                         | **---**  | [ebay](http://www.ebay.com/cln/robinhagman/small-and-modular-diy-kit/383550335019) |
+| Aeroponics container                   | 1        | [ikea](http://www.ikea.com/se/sv/catalog/products/60280205/) |
+| **irrigation**                         |          | [ebay](http://www.ebay.com/cln/robinhagman/small-and-modular-diy-kit/383550335019) |
 | water pump                             | 1        |         |
 | tubing (12mm(1/2"))                    | 0.08m    |         |
 | tubing (8mm(5/16"))                    | 0.08m    |         |
@@ -24,12 +24,12 @@
 | styrofoam (1x0.2m)                     | 1        | excluded |
 | sponge                                 | 2        | excluded |
 | cable ties                             | 4        | excluded |
-| **electronics**                        | **---**  | **---** |
+| **electronics**                        |          |          |
 | micro-controller + power supply        | 1        |         |
 | 12V 4A power supply                    | 1        |         |
 | cables                                 | 1m       |         |
 | resistor                               | 2        |         |
 | MOSFET transistor                      | 2        |         |
 | breadboard/pcb                         | 2        |         |
-| **sensors**                            | **---**  | **---** |
+| **sensors**                            |          |         |
 | manual pressure gauge                  | 1        | [ebay](http://www.ebay.com/cln/robinhagman/small-and-modular-diy-kit/383550335019) |
