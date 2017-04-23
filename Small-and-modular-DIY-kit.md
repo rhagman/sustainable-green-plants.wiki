@@ -37,7 +37,7 @@ The table is divided into four main sections: :droplet: `irrigation`, :zap: `ele
 | 2      | schottky diode                   | [elfa](https://www.elfa.se/en/schottky-diode-10-45-do-201ad-diodes-incorporated-sbr10u45sd1/p/30041505) |
 | 2      | capacitor                        | [elfa](https://www.elfa.se/en/capacitor-150-pf-kvdc-mm-murata-debb33a151kp2a/p/16572491) |
 | 2      | pcb terminal block (optional)    |          |
-| 2      | breadboard/pcb                   |          |
+| 1      | breadboard/pcb                   |          |
 |        | :mag: **sensors**                |          |
 | 1      | pressure gauge                   | [ebay](http://www.ebay.com/cln/robinhagman/small-and-modular-diy-kit/383550335019) |
 |        | :wrench: **tools**               |          |
