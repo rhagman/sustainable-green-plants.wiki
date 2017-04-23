@@ -36,7 +36,7 @@ The table is divided into four main sections: :droplet: `irrigation`, :zap: `ele
 | 2      | n-channel power mosfet	          | [elfa](https://www.elfa.se/en/mosfet-100-23-99-to-220-nxp-buk9575-100a/p/17131763) |
 | 2      | schottky diode                   | [elfa](https://www.elfa.se/en/schottky-diode-10-45-do-201ad-diodes-incorporated-sbr10u45sd1/p/30041505) |
 | 2      | capacitor                        | [elfa](https://www.elfa.se/en/capacitor-150-pf-kvdc-mm-murata-debb33a151kp2a/p/16572491) |
-| 2      | pcb terminal block (optional)    | [elfa](https://www.elfa.se/en/pcb-terminal-block-pitch-mm-horizontal-4p-phoenix-contact-mkds/p/14838331) |
+| 2      | pcb terminal block (optional)    |          |
 | 2      | breadboard/pcb                   |          |
 |        | :mag: **sensors**                |          |
 | 1      | pressure gauge                   | [ebay](http://www.ebay.com/cln/robinhagman/small-and-modular-diy-kit/383550335019) |
