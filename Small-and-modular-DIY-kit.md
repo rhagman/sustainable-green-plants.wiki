@@ -22,7 +22,7 @@ The table is divided into four main sections: :droplet: `irrigation`, :zap: `ele
 | 16     | elbow tube connector (6mm(1/4")) |          |
 | 11     | tee tube connector (6mm(1/4"))   |          |
 | 2      | ball valve switch                |          |
-| 5      | brass misting nozzles            |          |
+| 10     | brass misting nozzles            |          |
 | 2      | bulkhead fitting                 |          |
 | 1      | vase (1x0.2m)                    | excluded |
 | 1      | styrofoam (1x0.2m)               | excluded |
@@ -37,7 +37,7 @@ The table is divided into four main sections: :droplet: `irrigation`, :zap: `ele
 | 2      | schottky diode                   | [elfa](https://www.elfa.se/en/schottky-diode-10-45-do-201ad-diodes-incorporated-sbr10u45sd1/p/30041505) |
 | 2      | capacitor                        | [elfa](https://www.elfa.se/en/capacitor-150-pf-kvdc-mm-murata-debb33a151kp2a/p/16572491) |
 | 2      | pcb terminal block (optional)    |          |
-| 1      | breadboard/pcb                   |          |
+| 1      | breadboard/pcb                   | [itead](https://www.itead.cc) |
 |        | :mag: **sensors**                |          |
 | 1      | pressure gauge                   | [ebay](http://www.ebay.com/cln/robinhagman/small-and-modular-diy-kit/383550335019) |
 |        | :wrench: **tools**               |          |
@@ -54,4 +54,4 @@ The table is divided into four main sections: :droplet: `irrigation`, :zap: `ele
 | 1      | aluminum foil                    | excluded |
 | 2      | pet bottle                       | excluded |
 
-Instructions on how to put all of this together can be found at [imgur](http://imgur.com/user/SGPlants/submitted). :construction:
+Instructions on how to put all of this together can be found at [imgur](http://imgur.com/user/SGPlants/submitted).
