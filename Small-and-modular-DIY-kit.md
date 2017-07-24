@@ -3,6 +3,8 @@ In the table below you'll find all the items needed to build the *Small and modu
 
 The table is divided into four main sections: :droplet: `irrigation`, :zap: `electronics`, :mag: `sensors` and :wrench: `tools`. All of the irrigation items are for the parts handling liquids. The irrigation items can be found in the ebay link which takes you to a collection containing the items. **You will have to put in the amount yourself tough, since Ebay templates doesn't support for that functionality**. The excluded items are assumed that you can find by yourself or that you already have them. The goal for the *Basic kit* is to be as easy as possible. The kit has two parts: the aeroponics container and the vase in which you grow plants. :seedling:
 
+Instructions on how to put all of this together can be found at [imgur](http://imgur.com/user/SGPlants/submitted).
+
 | Amount | Description                      | Link     | Notes | Image |
 |  ---   | ---                              | ---      | ---   | ---   |
 | 1      | aeroponics container             | [ikea](http://www.ikea.com/se/sv/catalog/products/60280205/) | | [image](http://www.ikea.com/se/sv/images/products/kuggis-lada-med-lock-vit__0372094_PE551690_S4.JPG) |
@@ -48,5 +50,3 @@ The table is divided into four main sections: :droplet: `irrigation`, :zap: `ele
 | 1      | shrink tub                       | excluded |       |       |
 | 1      | aluminum foil                    | excluded |       |       |
 | 2      | PET bottles                      | excluded |       |       |
-
-Instructions on how to put all of this together can be found at [imgur](http://imgur.com/user/SGPlants/submitted).
