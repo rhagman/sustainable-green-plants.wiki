@@ -8,8 +8,8 @@ Instructions on how to put all of this together can be found at [imgur](http://i
 | Amount | Description                      | Link     | Notes | Image |
 |  ---   | ---                              | ---      | ---   | ---   |
 | 1      | aeroponics container             | [ikea](http://www.ikea.com/se/sv/catalog/products/60280205/) | | [image](http://www.ikea.com/se/sv/images/products/kuggis-lada-med-lock-vit__0372094_PE551690_S4.JPG) |
-|        | :droplet: **irrigation**         | [ebay](http://www.ebay.com/cln/robinhagman/small-and-modular-diy-kit/383550335019) | **Don't forget to check the amounts** | |
-| 1      | water pump                       | [ebay](http://www.ebay.com/itm/dc-12v-45w-0142-motor-high-pressure-diaphragm-water-self-priming-pump-4l-min/400758361869?hash=item5d4f0f4f0d) |       | [image](http://i.ebayimg.com/images/g/VBYAAOSwEK9T6vwq/s-l1600.jpg)|
+|        | :droplet: **irrigation**         |  | | |
+| 1      | water pump                       | [ebay](http://www.ebay.com/itm/dc-12v-45w-0142-motor-high-pressure-diaphragm-water-self-priming-pump-4l-min/400758361869?hash=item5d4f0f4f0d) | | [image](http://i.ebayimg.com/images/g/VBYAAOSwEK9T6vwq/s-l1600.jpg)|
 | 80 mm  | tubing (12mm(1/2"))              | [ebay](http://www.ebay.com/itm/pneumatic-push-in-fittings-for-air-water-hose-tube-stem-equal-connector-4-12mm/191149151018?hash=item2c8160932a) | Will be used with the pump | [image](http://www.ebaypa.com/albums/20140007/poa214453-5-.jpg) |
 | 80 mm  | tubing (8mm(5/16"))              | [ebay](http://www.ebay.com/itm/pneumatic-push-in-fittings-for-air-water-hose-tube-stem-equal-connector-4-12mm/191149151018?hash=item2c8160932a) | Will be used with the pump | [image](http://www.ebaypa.com/albums/20140007/poa214451-4-.jpg) |
 | 2 m    | tubing (6mm(1/4"))               | [ebay](http://www.ebay.com/itm/garden-patio-water-misting-cooling-system-sprinkler-nozzle-micro-irrigation-set/291518159407?hash=item43dfd61a2f) | Will be used to connect everything together, this tubing is a bit softer | [image](http://i.ebayimg.com/00/s/MTAwMVgxMDAx/z/DUgAAOSw-vlVkqTG/$_58.JPG) |
