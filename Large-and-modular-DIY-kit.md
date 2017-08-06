@@ -1,3 +1,4 @@
+⚠️ This page is not done. ⚠️ 
 # Basic kit
 In the table below you'll find all the items needed to build the *Small and modular DIY kit*. The table shows the description of the item, quantity of how much or how many of each item you need and a link that goes to the site where I got the items from.
 
