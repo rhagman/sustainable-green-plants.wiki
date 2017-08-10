@@ -14,6 +14,7 @@ The characteristics of a suitable aeroponics box and vase is very similar. Exclu
 | :----------- | :---- | :-------------- | :----: |
 | kuggis (small) | USD 7 | [ikea](http://www.ikea.com/us/en/catalog/products/60280205/) | :green_heart: |
 | kuggis (large) | USD 15 | [ikea](http://www.ikea.com/us/en/catalog/products/10280203/) | :green_heart: |
+| smartstore pro 45 vit | USD 17 | [tingstad](https://www.tingstad.com/se-sv/utrustning/sortering-forvaring/smartstore-forvaringsboxar/smartstore-pro-45-vit-3196010) | :blue_heart: |
 
 ## Irrigation
 This is the largest component of the HPA, so we'll break it down into smaller sections: [water pump](#water-pump), [tubing](#tubing) and [pressure vessel](#pressure-vessel).
