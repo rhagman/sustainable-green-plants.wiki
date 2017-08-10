@@ -1,5 +1,5 @@
 # List of materials
-Here is a list of the different **components** ([Irrigation](#irrigation), [Electronics](#electronics) and [Nutrient solution](#nutrient-solution)) that make up the *high pressure aeroponics (HPA)*. For each component we have considered a few different **parts**, each of them can be found in the different tables. In order to easily get an overview of which parts works well and which do not, we have the following **status icons**.
+Here is a list of the different **components** ([irrigation](#irrigation), [electronics](#electronics) and [nutrient solution](#nutrient-solution)) that make up the *high pressure aeroponics (HPA)*. For each component we have considered a few different **parts**, each of them can be found in the different tables. In order to easily get an overview of which parts works well and which do not, we have the following **status icons**.
 
 | icon           | Description |
 | :------------: | :---------- |
@@ -8,10 +8,15 @@ Here is a list of the different **components** ([Irrigation](#irrigation), [Elec
 | :broken_heart: | tested, works poorly |
 
 ## Container
-Information will be added "soon".
+The characteristics of a suitable aeroponics box and vase is very similar. Exclude light on the inside, reflect light on the outside, variety of sizes and looks.
+
+| Description  | Price | Can be found at | Status |
+| :----------- | :---- | :-------------- | :----: |
+| kuggis (small) | USD 7 | [ikea](http://www.ikea.com/us/en/catalog/products/60280205/) | :green_heart: |
+| kuggis (large) | USD 15 | [ikea](http://www.ikea.com/us/en/catalog/products/10280203/) | :green_heart: |
 
 ## Irrigation
-This is the largest component of the HPA, so we'll break it down into smaller sections: [water pump](#water-pump), [tubing](#tubing) and [Pressure vessel](#pressure-vessel).
+This is the largest component of the HPA, so we'll break it down into smaller sections: [water pump](#water-pump), [tubing](#tubing) and [pressure vessel](#pressure-vessel).
 
 ### Water pump
 There are a lot of different pumps that you can choose from. The important thing is that you pick one that is between 0.5-0.8MPa of pressure, runs on 12V, and that it turns itself of after reaching the target pressure. The type of pump suitable for this is the "High Pressure Diaphragm Water Self Priming Pump". Another aspect of the pump is the connector on which you attach the water tube.
