@@ -1,8 +1,15 @@
 # List of materials
-Here is a list of all the things you need to build the different parts of the system. Note that the wiki page is incomplete and a work in progress and that more information will be added.
+Here is a list of the different **components** ([Irrigation](#irrigation), [Electronics](#electronics) and [Nutrient solution](#nutrient-solution)) that make up the high pressure aeroponics (HPA). For each component we have considered a few different **parts**, each of them can be found in the different tables. In order to easily get an overview of which parts works well and which do not, we have the following icons.
+
+| icon           | Description |
+| :------------: | :---------- |
+| :blue_heart:   | not tested  |
+| :green_heart:  | tested, works well |
+| :broken_heart: | tested, works poorly |
+
 ## Irrigation
-| Component  | Price | Can be found at |
-| :--------- | :---- | :-------------- |
+| Description  | Price | Can be found at |
+| :----------- | :---- | :-------------- |
 | water pump | USD 15 | [ebay](http://www.ebay.com/itm/DC-12V-45W-0142-Motor-High-Pressure-Diaphragm-Water-Self-Priming-Pump-4L-Min-/400758361869?hash=item5d4f0f4f0d:g:VBYAAOSwEK9T6vwq&vxp=mtr) |
 | solenoid valve | USD 5 | [ebay](http://www.ebay.com/itm/DC-12V-1-4-Inlet-Feed-Water-Quick-Connect-Solenoid-Valve-for-RO-Reverse-Osmosis-/131552412253?hash=item1ea122825d:g:6QsAAOSwDNdVnMke) |
 | tubing (12mm(1/2")) black | USD 1/m | [ebay](http://www.ebay.com/itm/Pneumatic-Push-In-Fittings-for-Air-Water-Hose-Tube-Stem-Equal-Connector-4-12mm-/191149151018?var=&hash=item0) |
@@ -35,17 +42,17 @@ Works as intended, you'll need about 5 of them.
 ### Tubing
 1/4" to be compatible with our connectors and need to be able to hold at least 0.8MPa of pressure.
 
-## Electronics/On-line-sensors(probes)
-| Component  | Price | Can be found at |
-| :--------- | :---- | :-------------- |
+## Electronics
+| Description  | Price | Can be found at |
+| :----------- | :---- | :-------------- |
 | micro-controller (D1) | USD 2.76 | [aliexpress](https://www.aliexpress.com/item/D1-mini-Mini-NodeMcu-4M-bytes-Lua-WIFI-Internet-of-Things-development-board-based-ESP8266-by/32630518881.html) |
 | pH probe | USD 8 | [ebay](http://www.ebay.com/itm/Aquarium-Hydroponic-PH-Controller-Electrode-Probe-BNC-Connector-Meter-Sensor-/141975967592?hash=item210e6d5768) |
 | MinipH pH interface | USD 25 | [sparkyswidgets](https://www.sparkyswidgets.com/product/miniph/) |
 | DHT11 Temperature and Relative Humidity Sensor | USD 2 | [ebay](http://www.ebay.com/itm/New-DHT11-Temperature-and-Relative-Humidity-Sensor-Module-for-arduino/381374423685?_trksid=p2047675.c100005.m1851&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D36896%26meid%3D5823a2de156d475abc8ed73c9a075b63%26pid%3D100005%26rk%3D1%26rkt%3D6%26sd%3D310670497097) |
 
 ## Nutrient solution
-| Component  | Price | Can be found at |
-| :--------- | :---- | :-------------- |
+| Description  | Price | Can be found at |
+| :----------- | :---- | :-------------- |
 |  EC sensor | USD 6  | [ebay](http://www.ebay.com/itm/Digital-Hydroponics-EC-Conductivity-Tester-Meter-Water-Quality-Pool-New-/282035563858?hash=item41aaa12d52) |
 | pH sensor  | USD 10 | [ebay](http://www.ebay.com/itm/1X-Water-Digital-pH-Meter-Pocket-Tester-Pool-Measure-Pen-SPA-Aquarium-Test-Kit-/271960735463?hash=item3f521f7ee7) |
 
