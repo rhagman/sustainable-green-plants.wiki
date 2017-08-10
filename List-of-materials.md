@@ -10,8 +10,8 @@ Here is a list of the different **components** ([irrigation](#irrigation), [elec
 ## Container
 The characteristics of a suitable aeroponics box and vase is very similar. Exclude light on the inside, reflect light on the outside, variety of sizes and looks.
 
-| Description  | Price | Can be found at | Status |
-| :----------- | :---- | :-------------- | :----: |
+| Description  | Price | Found at | Status |
+| :----------- | :---- | :------- | :----: |
 | kuggis (small) | USD 7 | [ikea](http://www.ikea.com/us/en/catalog/products/60280205/) | :green_heart: |
 | kuggis (large) | USD 15 | [ikea](http://www.ikea.com/us/en/catalog/products/10280203/) | :green_heart: |
 | smartstore pro 45 vit | USD 17 | [tingstad](https://www.tingstad.com/se-sv/utrustning/sortering-forvaring/smartstore-forvaringsboxar/smartstore-pro-45-vit-3196010) | :blue_heart: |
@@ -22,8 +22,8 @@ This is the largest component of the HPA, so we'll break it down into smaller se
 ### Water pump
 There are a lot of different pumps that you can choose from. The important thing is that you pick one that is between 0.5-0.8MPa of pressure, runs on 12V, and that it turns itself of after reaching the target pressure. The type of pump suitable for this is the "High Pressure Diaphragm Water Self Priming Pump". Another aspect of the pump is the connector on which you attach the water tube.
 
-| Description  | Price | Can be found at | Status |
-| :----------- | :---- | :-------------- | :----: |
+| Description  | Price | Found at | Status |
+| :----------- | :---- | :------- | :----: |
 | water pump | USD 15 | [ebay](http://www.ebay.com/itm/DC-12V-45W-0142-Motor-High-Pressure-Diaphragm-Water-Self-Priming-Pump-4L-Min-/400758361869?hash=item5d4f0f4f0d:g:VBYAAOSwEK9T6vwq&vxp=mtr) | :green_heart: |
 | tubing (12mm(1/2")) black | USD 1/m | [ebay](http://www.ebay.com/itm/Pneumatic-Push-In-Fittings-for-Air-Water-Hose-Tube-Stem-Equal-Connector-4-12mm-/191149151018?var=&hash=item0) | :green_heart: |
 | tubing (8mm(5/16")) black | USD 1/m | [ebay](http://www.ebay.com/itm/Pneumatic-Push-In-Fittings-for-Air-Water-Hose-Tube-Stem-Equal-Connector-4-12mm-/191149151018?var=&hash=item0) | :green_heart: |
@@ -33,8 +33,8 @@ Searching for "Push Fit Tube Quick Connect 1/4" on ebay gives a huge amount of d
 
 The solenoid is used to control when and for how long the nozzles should spray the roots with the aerosol. They are rated at a maximum pressure of 0.8MPa, 12V, and are closed when off. This doubles as a safety valve if the pressure for some reason would go over the recommended 0.8MPa.
 
-| Description  | Price | Can be found at | Status |
-| :----------- | :---- | :-------------- | :----: |
+| Description  | Price | Found at | Status |
+| :----------- | :---- | :------- | :----: |
 | solenoid valve | USD 5 | [ebay](http://www.ebay.com/itm/DC-12V-1-4-Inlet-Feed-Water-Quick-Connect-Solenoid-Valve-for-RO-Reverse-Osmosis-/131552412253?hash=item1ea122825d:g:6QsAAOSwDNdVnMke) | :green_heart: |
 | tubing (6mm(1/4")) white | USD 1/m | [ebay](http://www.ebay.com/itm/1-4-5m-Meters-15ft-Tube-Tubing-Hose-Pipe-for-RO-Water-Filter-System-white-PE-/131073862874?hash=item1e849c6cda:g:jgkAAOxy63FSsXiB) | :green_heart: |
 | tubing (6mm(1/4")) black | USD 1/m | [ebay](http://www.ebay.com/itm/garden-patio-water-misting-cooling-system-sprinkler-nozzle-micro-irrigation-set/291518159407?hash=item43dfd61a2f) | :blue_heart: |
@@ -48,8 +48,8 @@ The solenoid is used to control when and for how long the nozzles should spray t
 | filter | USD 3 | [aliexpress](https://www.aliexpress.com/item/2-Points-Quickly-Pick-Up-Micro-Filter-Water-Purifier-Front-Facing-Stainless-Steel-Wire-Mesh-Filter/32775776805.html) | :blue_heart: |
 
 ### Pressure vessel
-| Description  | Price | Can be found at | Status |
-| :----------- | :---- | :-------------- | :----: |
+| Description  | Price | Found at | Status |
+| :----------- | :---- | :------- | :----: |
 | PET straight push in fitting | USD 2 (4 items) | [ebay](http://www.ebay.com/itm/401045944853) | :green_heart: |
 | PET elbow push in fitting | USD 5 (5 items) | [ebay](http://www.ebay.com/itm/5pc-Pneumatic-6mm-Tube-to-1-4-BSP-Male-Thread-Elbow-Connector-Push-In-Fitting-/282037876264?hash=item41aac47628) | :green_heart: |
 | PET straight push in fitting and screw nut (5 items) | USD 3 | [ebay](http://www.ebay.com/itm/Various-Pneumatic-Fittings-Air-Valve-Water-Hose-Tube-Pipe-Connector-Joiner-New-/222350504126?var=&hash=item33c51f70be) | :green_heart: |
@@ -57,21 +57,21 @@ The solenoid is used to control when and for how long the nozzles should spray t
 | PET bushing | USD 3 (2 items) | [ebay](http://www.ebay.com/itm/2PCS-3-8-Male-1-4-Female-Bushing-Length-12mm-Brass-Pipe-Fitting-Connector-/322336269157?hash=item4b0cbd2365:g:FyEAAOSwA3dYM9RI) | :green_heart: |
 
 ## Electronics
-| Description  | Price | Can be found at | Status |
-| :----------- | :---- | :-------------- | :----: |
+| Description  | Price | Found at | Status |
+| :----------- | :---- | :------- | :----: |
 | micro-controller (D1) | USD 2.76 | [aliexpress](https://www.aliexpress.com/item/D1-mini-Mini-NodeMcu-4M-bytes-Lua-WIFI-Internet-of-Things-development-board-based-ESP8266-by/32630518881.html) | :green_heart: |
 | pH probe | USD 8 | [ebay](http://www.ebay.com/itm/Aquarium-Hydroponic-PH-Controller-Electrode-Probe-BNC-Connector-Meter-Sensor-/141975967592?hash=item210e6d5768) | :green_heart: |
 | MinipH pH interface | USD 25 | [sparkyswidgets](https://www.sparkyswidgets.com/product/miniph/) | :green_heart: |
 | DHT11 Temperature and Relative Humidity Sensor | USD 2 | [ebay](http://www.ebay.com/itm/New-DHT11-Temperature-and-Relative-Humidity-Sensor-Module-for-arduino/381374423685?_trksid=p2047675.c100005.m1851&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D36896%26meid%3D5823a2de156d475abc8ed73c9a075b63%26pid%3D100005%26rk%3D1%26rkt%3D6%26sd%3D310670497097) | :green_heart: |
 
 ## Nutrient solution
-| Description  | Price | Can be found at | Status |
-| :----------- | :---- | :-------------- | :----: |
+| Description  | Price | Found at | Status |
+| :----------- | :---- | :------- | :----: |
 | EC sensor | USD 6  | [ebay](http://www.ebay.com/itm/Digital-Hydroponics-EC-Conductivity-Tester-Meter-Water-Quality-Pool-New-/282035563858?hash=item41aaa12d52) | :green_heart: |
 | pH sensor  | USD 10 | [ebay](http://www.ebay.com/itm/1X-Water-Digital-pH-Meter-Pocket-Tester-Pool-Measure-Pen-SPA-Aquarium-Test-Kit-/271960735463?hash=item3f521f7ee7) | :green_heart: |
 
 # Light suggestions
-| Effect     | Price | Can be found at | Status |
-| :--------- | :---- | :-------------- | :----: |
+| Effect     | Price | Found at | Status |
+| :--------- | :---- | :------- | :----: |
 | 120W       | USD 40 | [ebay](http://www.ebay.com/itm/1365-LED-120w-Grow-Light-Lamps-Full-Spectrum-Indoor-Garden-Quad-band-Plant-Panel-/201604969575?hash=item2ef097b467:g:i-kAAOSwlfxXGIW3) | :green_heart: |
 | 16W        | USD 56 | [ikea](http://www.ikea.com/se/sv/catalog/products/70323110/) | :green_heart: |
