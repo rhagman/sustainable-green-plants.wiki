@@ -1,5 +1,5 @@
 # List of materials
-Here is a list of the different **components** ([Irrigation](#irrigation), [Electronics](#electronics) and [Nutrient solution](#nutrient-solution)) that make up the high pressure aeroponics (HPA). For each component we have considered a few different **parts**, each of them can be found in the different tables. In order to easily get an overview of which parts works well and which do not, we have the following *status icons*.
+Here is a list of the different **components** ([Irrigation](#irrigation), [Electronics](#electronics) and [Nutrient solution](#nutrient-solution)) that make up the *high pressure aeroponics (HPA)*. For each component we have considered a few different **parts**, each of them can be found in the different tables. In order to easily get an overview of which parts works well and which do not, we have the following **status icons**.
 
 | icon           | Description |
 | :------------: | :---------- |
@@ -7,41 +7,51 @@ Here is a list of the different **components** ([Irrigation](#irrigation), [Elec
 | :green_heart:  | tested, works well |
 | :broken_heart: | tested, works poorly |
 
+## Container
+Information will be added "soon".
+
 ## Irrigation
+This is the largest component of the HPA, so we'll break it down into smaller sections: [water pump](#water-pump), [tubing](#tubing) and [Pressure vessel](#pressure-vessel).
+
+### Water pump
+There are a lot of different pumps that you can choose from. The important thing is that you pick one that is between 0.5-0.8MPa of pressure, runs on 12V, and that it turns itself of after reaching the target pressure. The type of pump suitable for this is the "High Pressure Diaphragm Water Self Priming Pump". Another aspect of the pump is the connector on which you attach the water tube.
+
 | Description  | Price | Can be found at | Status |
 | :----------- | :---- | :-------------- | :----: |
 | water pump | USD 15 | [ebay](http://www.ebay.com/itm/DC-12V-45W-0142-Motor-High-Pressure-Diaphragm-Water-Self-Priming-Pump-4L-Min-/400758361869?hash=item5d4f0f4f0d:g:VBYAAOSwEK9T6vwq&vxp=mtr) | :green_heart: |
-| solenoid valve | USD 5 | [ebay](http://www.ebay.com/itm/DC-12V-1-4-Inlet-Feed-Water-Quick-Connect-Solenoid-Valve-for-RO-Reverse-Osmosis-/131552412253?hash=item1ea122825d:g:6QsAAOSwDNdVnMke) | :green_heart: |
 | tubing (12mm(1/2")) black | USD 1/m | [ebay](http://www.ebay.com/itm/Pneumatic-Push-In-Fittings-for-Air-Water-Hose-Tube-Stem-Equal-Connector-4-12mm-/191149151018?var=&hash=item0) | :green_heart: |
 | tubing (8mm(5/16")) black | USD 1/m | [ebay](http://www.ebay.com/itm/Pneumatic-Push-In-Fittings-for-Air-Water-Hose-Tube-Stem-Equal-Connector-4-12mm-/191149151018?var=&hash=item0) | :green_heart: |
+
+### Tubing
+🚧 
+This is a neat kit with a pressure gauge and a few very useful connectors that we will use to connect our high pressure system to the spay nozzles responsible for making the aerosol. The connectors are so good that I think I'll try to build the whole system with them later on. Can be found on ebay by searching for "Push Fit Tube Quick Connect 1/4"", the connectors and tubes will be kept to 3/8" and 1/4".
+
+This is used to control when and for how long the nozzles should spray the roots with the aerosol. They are rated at a maximum pressure of 0.8MPa, 12V, and are closed when off.
+
+Works as intended, you'll need about 5 of them.
+
+1/4" to be compatible with our connectors and need to be able to hold at least 0.8MPa of pressure.
+
+| Description  | Price | Can be found at | Status |
+| :----------- | :---- | :-------------- | :----: |
+| solenoid valve | USD 5 | [ebay](http://www.ebay.com/itm/DC-12V-1-4-Inlet-Feed-Water-Quick-Connect-Solenoid-Valve-for-RO-Reverse-Osmosis-/131552412253?hash=item1ea122825d:g:6QsAAOSwDNdVnMke) | :green_heart: |
 | tubing (6mm(1/4")) white | USD 1/m | [ebay](http://www.ebay.com/itm/1-4-5m-Meters-15ft-Tube-Tubing-Hose-Pipe-for-RO-Water-Filter-System-white-PE-/131073862874?hash=item1e849c6cda:g:jgkAAOxy63FSsXiB) | :green_heart: |
-| tubing (6mm(1/4")) black | USD 1/m | [ebay](http://www.ebay.com/itm/garden-patio-water-misting-cooling-system-sprinkler-nozzle-micro-irrigation-set/291518159407?hash=item43dfd61a2f) | :green_heart: |
+| tubing (6mm(1/4")) black | USD 1/m | [ebay](http://www.ebay.com/itm/garden-patio-water-misting-cooling-system-sprinkler-nozzle-micro-irrigation-set/291518159407?hash=item43dfd61a2f) | :blue_heart: |
 | 3 way tube connector | USD 3 (10 items) | [ebay](http://www.ebay.com/itm/10pcs-1-4-Male-Tee-Union-Quick-Connector-Fitting-Water-Reverse-Osmosis-Filter-/182036099777?hash=item2a623272c1:g:zLoAAOSw3v5YtXT5) | :green_heart: |
 | elbow tube connector | USD 3 (10 items) | [ebay](http://www.ebay.com/itm/10pcs-1-4-Tube-90-Elbow-Quick-Connect-for-Reverse-Osmosis-Water-Fittings-/231531620310?hash=item35e85c27d6:g:2ngAAOSwqu9VLIYb) | :green_heart: |
 | ball valve switch | USD 4 (5 items) | [ebay](http://www.ebay.com/itm/5x-OD-Tube-1-4-6mm-Ball-Valve-Quick-Connect-Shut-off-Switch-for-Water-Purifier-/381243102306?hash=item58c3dc1462) | :green_heart: |
+| brass misting nozzles | USD 8 | [ebay](http://www.ebay.com/itm/Brass-Misting-Nozzles-for-Cooling-System-0-012-0-3-mm-10-24-UNC-Garden-/251630116756?var=550532911585&hash=item3a9652df94:m:m_QUvZRcaxHUcKlIjZhn04A) | :green_heart: |
+| connectors and pressure gauge | USD 13 | [ebay](http://www.ebay.com/itm/Tap-Water-Pressure-Test-With-Oil-Pressure-Gauge-16MPa-For-Water-Purifiers-1-2-/251399603152?hash=item3a889583d0:g:-gYAAMXQlgtSpX2E) | :green_heart: |
+| filter | USD 3 | [aliexpress](https://www.aliexpress.com/item/2-Points-Quickly-Pick-Up-Micro-Filter-Water-Purifier-Front-Facing-Stainless-Steel-Wire-Mesh-Filter/32775776805.html) | :blue_heart: |
+
+### Pressure vessel
+| Description  | Price | Can be found at | Status |
+| :----------- | :---- | :-------------- | :----: |
 | PET straight push in fitting | USD 2 (4 items) | [ebay](http://www.ebay.com/itm/401045944853) | :green_heart: |
 | PET elbow push in fitting | USD 5 (5 items) | [ebay](http://www.ebay.com/itm/5pc-Pneumatic-6mm-Tube-to-1-4-BSP-Male-Thread-Elbow-Connector-Push-In-Fitting-/282037876264?hash=item41aac47628) | :green_heart: |
 | PET straight push in fitting and screw nut (5 items) | USD 3 | [ebay](http://www.ebay.com/itm/Various-Pneumatic-Fittings-Air-Valve-Water-Hose-Tube-Pipe-Connector-Joiner-New-/222350504126?var=&hash=item33c51f70be) | :green_heart: |
 | PET hex lock nut | USD 5 (10 items) | [ebay](http://www.ebay.com/itm/1-4BSP-Female-Thread-Brass-Pipe-Fitting-Hex-Lock-Nut-10pcs-/252218810462?hash=item3ab969a05e:g:WKUAAOSwxp9W6PGI) | :green_heart: |
 | PET bushing | USD 3 (2 items) | [ebay](http://www.ebay.com/itm/2PCS-3-8-Male-1-4-Female-Bushing-Length-12mm-Brass-Pipe-Fitting-Connector-/322336269157?hash=item4b0cbd2365:g:FyEAAOSwA3dYM9RI) | :green_heart: |
-| brass misting nozzles | USD 8 | [ebay](http://www.ebay.com/itm/Brass-Misting-Nozzles-for-Cooling-System-0-012-0-3-mm-10-24-UNC-Garden-/251630116756?var=550532911585&hash=item3a9652df94:m:m_QUvZRcaxHUcKlIjZhn04A) | :green_heart: |
-| connectors and pressure gauge | USD 13 | [ebay](http://www.ebay.com/itm/Tap-Water-Pressure-Test-With-Oil-Pressure-Gauge-16MPa-For-Water-Purifiers-1-2-/251399603152?hash=item3a889583d0:g:-gYAAMXQlgtSpX2E) | :green_heart: |
-| filter | USD 3 | [aliexpress](https://www.aliexpress.com/item/2-Points-Quickly-Pick-Up-Micro-Filter-Water-Purifier-Front-Facing-Stainless-Steel-Wire-Mesh-Filter/32775776805.html) | :blue_heart: |
-
-### Water pump
-There are a lot of different pumps that you can choose from. The important thing is that you pick one that is between 0.5-0.8MPa of pressure, runs on 12V, and that turns itself of after it reaches the target pressure.  The type of pump suitable for this is the "High Pressure Diaphragm Water Self Priming Pump". Another aspect of the pump is the connector on which you attach the water tube.
-
-### Connectors and pressure gauge
-This is a neat kit with a pressure gauge and a few very useful connectors that we will use to connect our high pressure system to the spay nozzles responsible for making the aerosol. The connectors are so good that I think I'll try to build the whole system with them later on. Can be found on ebay by searching for "Push Fit Tube Quick Connect 1/4"", the connectors and tubes will be kept to 3/8" and 1/4".
-
-### Solenoid valve
-This is used to control when and for how long the nozzles should spray the roots with the aerosol. They are rated at a maximum pressure of 0.8MPa, 12V, and are closed when off.
-
-### Brass misting nozzles
-Works as intended, you'll need about 5 of them.
-
-### Tubing
-1/4" to be compatible with our connectors and need to be able to hold at least 0.8MPa of pressure.
 
 ## Electronics
 | Description  | Price | Can be found at | Status |
@@ -54,7 +64,7 @@ Works as intended, you'll need about 5 of them.
 ## Nutrient solution
 | Description  | Price | Can be found at | Status |
 | :----------- | :---- | :-------------- | :----: |
-|  EC sensor | USD 6  | [ebay](http://www.ebay.com/itm/Digital-Hydroponics-EC-Conductivity-Tester-Meter-Water-Quality-Pool-New-/282035563858?hash=item41aaa12d52) | :green_heart: |
+| EC sensor | USD 6  | [ebay](http://www.ebay.com/itm/Digital-Hydroponics-EC-Conductivity-Tester-Meter-Water-Quality-Pool-New-/282035563858?hash=item41aaa12d52) | :green_heart: |
 | pH sensor  | USD 10 | [ebay](http://www.ebay.com/itm/1X-Water-Digital-pH-Meter-Pocket-Tester-Pool-Measure-Pen-SPA-Aquarium-Test-Kit-/271960735463?hash=item3f521f7ee7) | :green_heart: |
 
 # Light suggestions
