@@ -33,19 +33,20 @@ Searching for "Push Fit Tube Quick Connect 1/4" on ebay gives a huge amount of d
 
 The solenoid is used to control when and for how long the nozzles should spray the roots with the aerosol. They are rated at a maximum pressure of 0.8MPa, 12V, and are closed when off. This doubles as a safety valve if the pressure for some reason would go over the recommended 0.8MPa.
 
-| Description  | Price | Found at | Status |
-| :----------- | :---- | :------- | :----: |
-| solenoid valve | USD 5 | [ebay](http://www.ebay.com/itm/DC-12V-1-4-Inlet-Feed-Water-Quick-Connect-Solenoid-Valve-for-RO-Reverse-Osmosis-/131552412253?hash=item1ea122825d:g:6QsAAOSwDNdVnMke) | :green_heart: |
-| tubing (6mm(1/4")) white | USD 1/m | [ebay](http://www.ebay.com/itm/1-4-5m-Meters-15ft-Tube-Tubing-Hose-Pipe-for-RO-Water-Filter-System-white-PE-/131073862874?hash=item1e849c6cda:g:jgkAAOxy63FSsXiB) | :green_heart: |
-| tubing (6mm(1/4")) black | USD 1/m | [ebay](http://www.ebay.com/itm/garden-patio-water-misting-cooling-system-sprinkler-nozzle-micro-irrigation-set/291518159407?hash=item43dfd61a2f) | :blue_heart: |
-| 3 way tube connector | USD 3 (10 items) | [ebay](http://www.ebay.com/itm/10pcs-1-4-Male-Tee-Union-Quick-Connector-Fitting-Water-Reverse-Osmosis-Filter-/182036099777?hash=item2a623272c1:g:zLoAAOSw3v5YtXT5) | :green_heart: |
-| elbow tube connector | USD 3 (10 items) | [ebay](http://www.ebay.com/itm/10pcs-1-4-Tube-90-Elbow-Quick-Connect-for-Reverse-Osmosis-Water-Fittings-/231531620310?hash=item35e85c27d6:g:2ngAAOSwqu9VLIYb) | :green_heart: |
-| ball valve switch | USD 4 (5 items) | [ebay](http://www.ebay.com/itm/5x-OD-Tube-1-4-6mm-Ball-Valve-Quick-Connect-Shut-off-Switch-for-Water-Purifier-/381243102306?hash=item58c3dc1462) | :green_heart: |
-| brass nozzles | USD 6 (5 items) | [ebay](http://www.ebay.com/itm/Brass-Misting-Nozzles-for-Cooling-System-0-012-0-3-mm-10-24-UNC-Garden-/251630116756?var=550532911585&hash=item3a9652df94:m:m_QUvZRcaxHUcKlIjZhn04A) | :green_heart: |
-| electroplated brass nozzles (0.1mm) | USD 7 (10 items) | [ebay](http://www.ebay.com/itm/1PC-10PC-Low-pressure-Atomizing-Misting-Nozzle-Spray-Injector-Atomization-Head/232098011779?ssPageName=STRK%3AMEBIDX%3AIT&var=531298881487&_trksid=p2057872.m2749.l2649) | :broken_heart: |
-| electroplated brass nozzles (0.3mm) | USD 7 (10 items) | [ebay](http://www.ebay.com/itm/1PC-10PC-Low-pressure-Atomizing-Misting-Nozzle-Spray-Injector-Atomization-Head/232098011779?ssPageName=STRK%3AMEBIDX%3AIT&var=531298881487&_trksid=p2057872.m2749.l2649) | :blue_heart: |
-| connectors and pressure gauge | USD 13 | [ebay](http://www.ebay.com/itm/Tap-Water-Pressure-Test-With-Oil-Pressure-Gauge-16MPa-For-Water-Purifiers-1-2-/251399603152?hash=item3a889583d0:g:-gYAAMXQlgtSpX2E) | :green_heart: |
-| filter | USD 3 | [aliexpress](https://www.aliexpress.com/item/2-Points-Quickly-Pick-Up-Micro-Filter-Water-Purifier-Front-Facing-Stainless-Steel-Wire-Mesh-Filter/32775776805.html) | :blue_heart: |
+| Description  | Price | Found at | Status | Extra info |
+| :----------- | :---- | :------- | :----: | :--------- |
+| solenoid valve | USD 5 | [ebay](http://www.ebay.com/itm/DC-12V-1-4-Inlet-Feed-Water-Quick-Connect-Solenoid-Valve-for-RO-Reverse-Osmosis-/131552412253?hash=item1ea122825d:g:6QsAAOSwDNdVnMke) | :green_heart: | |
+| tubing (6mm(1/4")) white | USD 1/m | [ebay](http://www.ebay.com/itm/1-4-5m-Meters-15ft-Tube-Tubing-Hose-Pipe-for-RO-Water-Filter-System-white-PE-/131073862874?hash=item1e849c6cda:g:jgkAAOxy63FSsXiB) | :green_heart: | |
+| tubing (6mm(1/4")) black | USD 1/m | [ebay](http://www.ebay.com/itm/garden-patio-water-misting-cooling-system-sprinkler-nozzle-micro-irrigation-set/291518159407?hash=item43dfd61a2f) | :blue_heart: | |
+| tee connector | USD 3 (10 items) | [ebay](http://www.ebay.com/itm/10pcs-1-4-Male-Tee-Union-Quick-Connector-Fitting-Water-Reverse-Osmosis-Filter-/182036099777?hash=item2a623272c1:g:zLoAAOSw3v5YtXT5) | :green_heart: | |
+| tee connector | USD | [ebay](http://www.ebay.com/itm/10PCS-Pneumatic-T-type-Union-Air-Tube-Push-In-To-Connector-Fitting-Quick-Release/252425691709?ssPageName=STRK%3AMEBIDX%3AIT&var=551278663629&_trksid=p2057872.m2749.l2649) | :blue_heart: | [album](https://goo.gl/photos/AC8JAHowE67Cifxz8) |
+| elbow tube connector | USD 3 (10 items) | [ebay](http://www.ebay.com/itm/10pcs-1-4-Tube-90-Elbow-Quick-Connect-for-Reverse-Osmosis-Water-Fittings-/231531620310?hash=item35e85c27d6:g:2ngAAOSwqu9VLIYb) | :green_heart: | |
+| ball valve switch | USD 4 (5 items) | [ebay](http://www.ebay.com/itm/5x-OD-Tube-1-4-6mm-Ball-Valve-Quick-Connect-Shut-off-Switch-for-Water-Purifier-/381243102306?hash=item58c3dc1462) | :green_heart: | |
+| brass nozzles | USD 6 (5 items) | [ebay](http://www.ebay.com/itm/Brass-Misting-Nozzles-for-Cooling-System-0-012-0-3-mm-10-24-UNC-Garden-/251630116756?var=550532911585&hash=item3a9652df94:m:m_QUvZRcaxHUcKlIjZhn04A) | :green_heart: | |
+| electroplated brass nozzles (0.1mm) | USD 7 (10 items) | [ebay](http://www.ebay.com/itm/1PC-10PC-Low-pressure-Atomizing-Misting-Nozzle-Spray-Injector-Atomization-Head/232098011779?ssPageName=STRK%3AMEBIDX%3AIT&var=531298881487&_trksid=p2057872.m2749.l2649) | :broken_heart: | |
+| electroplated brass nozzles (0.3mm) | USD 7 (10 items) | [ebay](http://www.ebay.com/itm/1PC-10PC-Low-pressure-Atomizing-Misting-Nozzle-Spray-Injector-Atomization-Head/232098011779?ssPageName=STRK%3AMEBIDX%3AIT&var=531298881487&_trksid=p2057872.m2749.l2649) | :blue_heart: | |
+| connectors and pressure gauge | USD 13 | [ebay](http://www.ebay.com/itm/Tap-Water-Pressure-Test-With-Oil-Pressure-Gauge-16MPa-For-Water-Purifiers-1-2-/251399603152?hash=item3a889583d0:g:-gYAAMXQlgtSpX2E) | :green_heart: | |
+| filter | USD 3 | [aliexpress](https://www.aliexpress.com/item/2-Points-Quickly-Pick-Up-Micro-Filter-Water-Purifier-Front-Facing-Stainless-Steel-Wire-Mesh-Filter/32775776805.html) | :blue_heart: | |
 
 ### Pressure vessel
 | Description  | Price | Found at | Status |
