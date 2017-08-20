@@ -60,12 +60,14 @@ The solenoid is used to control when and for how long the nozzles should spray t
 | PET bushing | USD 3 (2 items) | [ebay](http://www.ebay.com/itm/2PCS-3-8-Male-1-4-Female-Bushing-Length-12mm-Brass-Pipe-Fitting-Connector-/322336269157?hash=item4b0cbd2365:g:FyEAAOSwA3dYM9RI) | :green_heart: |
 
 ## Electronics
-| Description  | Price | Found at | Status |
-| :----------- | :---- | :------- | :----: |
-| micro-controller (D1) | USD 2.76 | [aliexpress](https://www.aliexpress.com/item/D1-mini-Mini-NodeMcu-4M-bytes-Lua-WIFI-Internet-of-Things-development-board-based-ESP8266-by/32630518881.html) | :green_heart: |
-| pH probe | USD 8 | [ebay](http://www.ebay.com/itm/Aquarium-Hydroponic-PH-Controller-Electrode-Probe-BNC-Connector-Meter-Sensor-/141975967592?hash=item210e6d5768) | :green_heart: |
+| Description  | Price | Found at | Status | Extra info |
+| :----------- | :---- | :------- | :----: | :--------- |
+| micro-controller (D1) | USD 2.76 | [aliexpress](https://www.aliexpress.com/item/D1-mini-Mini-NodeMcu-4M-bytes-Lua-WIFI-Internet-of-Things-development-board-based-ESP8266-by/32630518881.html) | :green_heart: | |
+| pH probe | USD 8 | [ebay](http://www.ebay.com/itm/Aquarium-Hydroponic-PH-Controller-Electrode-Probe-BNC-Connector-Meter-Sensor-/141975967592?hash=item210e6d5768) | :green_heart: | |
 | MinipH pH interface | USD 25 | [sparkyswidgets](https://www.sparkyswidgets.com/product/miniph/) | :green_heart: |
-| DHT11 Temperature and Relative Humidity Sensor | USD 2 | [ebay](http://www.ebay.com/itm/New-DHT11-Temperature-and-Relative-Humidity-Sensor-Module-for-arduino/381374423685?_trksid=p2047675.c100005.m1851&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D36896%26meid%3D5823a2de156d475abc8ed73c9a075b63%26pid%3D100005%26rk%3D1%26rkt%3D6%26sd%3D310670497097) | :green_heart: |
+| DHT11 Temperature and Relative Humidity Sensor | USD 2 | [ebay](http://www.ebay.com/itm/New-DHT11-Temperature-and-Relative-Humidity-Sensor-Module-for-arduino/381374423685?_trksid=p2047675.c100005.m1851&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D36896%26meid%3D5823a2de156d475abc8ed73c9a075b63%26pid%3D100005%26rk%3D1%26rkt%3D6%26sd%3D310670497097) | :green_heart: | |
+| Power supply | USD 19 | [ebay](http://www.ebay.com/itm/172589666021?var=471422989078) | :green_heart: | Terminal block included |
+| Power supply | USD 12 | [aliexpress](https://www.aliexpress.com/item/50W-60W-80W-100W-150W-LED-Power-Supply-Transformer-Waterproof-IP67-Switch-Driver-220V-110V-to/32799560879.html?spm=2114.10010108.1000015.4.4b24ae2boDMpVn&s=p) | :blue_heart: | |
 
 ## Nutrient solution
 | Description  | Price | Found at | Status | Extra info |
