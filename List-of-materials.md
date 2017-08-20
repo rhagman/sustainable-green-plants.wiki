@@ -48,6 +48,7 @@ The solenoid is used to control when and for how long the nozzles should spray t
 | electroplated brass nozzles (0.3mm) | USD 7 (10 items) | [ebay](http://www.ebay.com/itm/1PC-10PC-Low-pressure-Atomizing-Misting-Nozzle-Spray-Injector-Atomization-Head/232098011779?ssPageName=STRK%3AMEBIDX%3AIT&var=531298881487&_trksid=p2057872.m2749.l2649) | :blue_heart: | |
 | connectors and pressure gauge | USD 13 | [ebay](http://www.ebay.com/itm/Tap-Water-Pressure-Test-With-Oil-Pressure-Gauge-16MPa-For-Water-Purifiers-1-2-/251399603152?hash=item3a889583d0:g:-gYAAMXQlgtSpX2E) | :green_heart: | |
 | filter | USD 3 | [aliexpress](https://www.aliexpress.com/item/2-Points-Quickly-Pick-Up-Micro-Filter-Water-Purifier-Front-Facing-Stainless-Steel-Wire-Mesh-Filter/32775776805.html) | :blue_heart: | |
+| filter | USD 7 | [aliexpress](https://www.aliexpress.com/item/Water-purifier-Stainless-steel-mesh-Miniature-filter-for-1-4-Water-pipe-Filter-the-sediment-Water/32820307976.html?scm=1007.13409.42812.0&amp;pvid=4c8bb105-c043-4432-8629-ba13cc775796&amp;tpp=1) | :blue_heart: | smallest filter |
 
 ### Pressure vessel
 | Description  | Price | Found at | Status |
