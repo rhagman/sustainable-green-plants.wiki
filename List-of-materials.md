@@ -25,6 +25,7 @@ There are a lot of different pumps that you can choose from. The important thing
 | Description  | Price | Found at | Status |
 | :----------- | :---- | :------- | :----: |
 | water pump | USD 15 | [ebay](http://www.ebay.com/itm/DC-12V-45W-0142-Motor-High-Pressure-Diaphragm-Water-Self-Priming-Pump-4L-Min-/400758361869?hash=item5d4f0f4f0d:g:VBYAAOSwEK9T6vwq&vxp=mtr) | :green_heart: |
+| water pump | USD 140 | [steam-brite](http://www.steam-brite.com/aquatec-water-pump-115v-mytee-c305-carpet-cleaning-machines-58elk120-ap120-58flc120-edic-g13761-58elk120-p-8841.html) | :blue_heart: |
 | tubing (12mm(1/2")) black | USD 1/m | [ebay](http://www.ebay.com/itm/Pneumatic-Push-In-Fittings-for-Air-Water-Hose-Tube-Stem-Equal-Connector-4-12mm-/191149151018?var=&hash=item0) | :green_heart: |
 | tubing (8mm(5/16")) black | USD 1/m | [ebay](http://www.ebay.com/itm/Pneumatic-Push-In-Fittings-for-Air-Water-Hose-Tube-Stem-Equal-Connector-4-12mm-/191149151018?var=&hash=item0) | :green_heart: |
 
