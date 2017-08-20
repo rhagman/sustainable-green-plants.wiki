@@ -68,10 +68,11 @@ The solenoid is used to control when and for how long the nozzles should spray t
 | DHT11 Temperature and Relative Humidity Sensor | USD 2 | [ebay](http://www.ebay.com/itm/New-DHT11-Temperature-and-Relative-Humidity-Sensor-Module-for-arduino/381374423685?_trksid=p2047675.c100005.m1851&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D36896%26meid%3D5823a2de156d475abc8ed73c9a075b63%26pid%3D100005%26rk%3D1%26rkt%3D6%26sd%3D310670497097) | :green_heart: |
 
 ## Nutrient solution
-| Description  | Price | Found at | Status |
-| :----------- | :---- | :------- | :----: |
-| EC sensor | USD 6  | [ebay](http://www.ebay.com/itm/Digital-Hydroponics-EC-Conductivity-Tester-Meter-Water-Quality-Pool-New-/282035563858?hash=item41aaa12d52) | :green_heart: |
-| pH sensor  | USD 10 | [ebay](http://www.ebay.com/itm/1X-Water-Digital-pH-Meter-Pocket-Tester-Pool-Measure-Pen-SPA-Aquarium-Test-Kit-/271960735463?hash=item3f521f7ee7) | :green_heart: |
+| Description  | Price | Found at | Status | Extra info |
+| :----------- | :---- | :------- | :----: | :--------- |
+| EC sensor | USD 6  | [ebay](http://www.ebay.com/itm/Digital-Hydroponics-EC-Conductivity-Tester-Meter-Water-Quality-Pool-New-/282035563858?hash=item41aaa12d52) | :green_heart: | |
+| pH sensor  | USD 10 | [ebay](http://www.ebay.com/itm/1X-Water-Digital-pH-Meter-Pocket-Tester-Pool-Measure-Pen-SPA-Aquarium-Test-Kit-/271960735463?hash=item3f521f7ee7) | :green_heart: | |
+| Nutrient | USD 14 | - | :green_heart: | General Hydroponics MaxiGro, usually only ships to Sweden at the unreasonable price of USD 40 |
 
 # Light suggestions
 | Effect     | Price | Found at | Status |
