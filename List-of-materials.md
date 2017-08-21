@@ -47,6 +47,7 @@ The solenoid is used to control when and for how long the nozzles should spray t
 | electroplated brass nozzles (0.1mm) | USD 7 (10 items) | [ebay](http://www.ebay.com/itm/1PC-10PC-Low-pressure-Atomizing-Misting-Nozzle-Spray-Injector-Atomization-Head/232098011779?ssPageName=STRK%3AMEBIDX%3AIT&var=531298881487&_trksid=p2057872.m2749.l2649) | :broken_heart: | [album](https://goo.gl/photos/VpBJqKYwqCYJgeJQ7) |
 | electroplated brass nozzles (0.3mm) | USD 7 (10 items) | [ebay](http://www.ebay.com/itm/1PC-10PC-Low-pressure-Atomizing-Misting-Nozzle-Spray-Injector-Atomization-Head/232098011779?ssPageName=STRK%3AMEBIDX%3AIT&var=531298881487&_trksid=p2057872.m2749.l2649) | :blue_heart: | |
 | connectors and pressure gauge | USD 13 | [ebay](http://www.ebay.com/itm/Tap-Water-Pressure-Test-With-Oil-Pressure-Gauge-16MPa-For-Water-Purifiers-1-2-/251399603152?hash=item3a889583d0:g:-gYAAMXQlgtSpX2E) | :green_heart: | |
+| connectors and pressure gauge | USD 12 | [amazon](https://www.amazon.com/gp/product/B0124FAV6Q/ref=od_aui_detailpages02?ie=UTF8&psc=1) | :blue_heart: | |
 | filter | USD 3 | [aliexpress](https://www.aliexpress.com/item/2-Points-Quickly-Pick-Up-Micro-Filter-Water-Purifier-Front-Facing-Stainless-Steel-Wire-Mesh-Filter/32775776805.html) | :blue_heart: | |
 | filter | USD 7 | [aliexpress](https://www.aliexpress.com/item/Water-purifier-Stainless-steel-mesh-Miniature-filter-for-1-4-Water-pipe-Filter-the-sediment-Water/32820307976.html?scm=1007.13409.42812.0&amp;pvid=4c8bb105-c043-4432-8629-ba13cc775796&amp;tpp=1) | :blue_heart: | smallest filter |
 
@@ -68,6 +69,9 @@ The solenoid is used to control when and for how long the nozzles should spray t
 | DHT11 Temperature and Relative Humidity Sensor | USD 2 | [ebay](http://www.ebay.com/itm/New-DHT11-Temperature-and-Relative-Humidity-Sensor-Module-for-arduino/381374423685?_trksid=p2047675.c100005.m1851&_trkparms=aid%3D222007%26algo%3DSIC.MBE%26ao%3D1%26asc%3D36896%26meid%3D5823a2de156d475abc8ed73c9a075b63%26pid%3D100005%26rk%3D1%26rkt%3D6%26sd%3D310670497097) | :green_heart: | |
 | Power supply | USD 19 | [ebay](http://www.ebay.com/itm/172589666021?var=471422989078) | :green_heart: | Terminal block included |
 | Power supply | USD 12 | [aliexpress](https://www.aliexpress.com/item/50W-60W-80W-100W-150W-LED-Power-Supply-Transformer-Waterproof-IP67-Switch-Driver-220V-110V-to/32799560879.html?spm=2114.10010108.1000015.4.4b24ae2boDMpVn&s=p) | :blue_heart: | |
+| Pressure sensor | USD 16 | [ebay](http://www.ebay.com/itm/Pressure-transducer-or-sender-5V-Stainless-Steel-for-Oil-Fuel-Air-Water/132258293597?ssPageName=STRK%3AMEBIDX%3AIT&var=431588849346&_trksid=p2057872.m2749.l2649) | :blue_heart: | |
+| Pressure sensor | USD 10 | [ebay](http://www.ebay.com/itm/G1-4-inch-5V-0-1-2-MPa-Pressure-Transducer-Sensor-Oil-Fuel-Diesel-Gas-Water-Air/321801631422?ssPageName=STRK%3AMEBIDX%3AIT&_trksid=p2057872.m2749.l2649) | :blue_heart: | |
+| Flow sensor | USD 10 | [amazon](https://www.amazon.com/gp/product/B01D44N41U/ref=oh_aui_detailpage_o04_s02?ie=UTF8&psc=1) | :blue_heart: | |
 
 ## Nutrient solution
 | Description  | Price | Found at | Status | Extra info |
