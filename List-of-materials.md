@@ -86,3 +86,9 @@ The solenoid is used to control when and for how long the nozzles should spray t
 | :--------- | :---- | :------- | :----: |
 | 120W       | USD 40 | [ebay](http://www.ebay.com/itm/1365-LED-120w-Grow-Light-Lamps-Full-Spectrum-Indoor-Garden-Quad-band-Plant-Panel-/201604969575?hash=item2ef097b467:g:i-kAAOSwlfxXGIW3) | :green_heart: |
 | 16W        | USD 56 | [ikea](http://www.ikea.com/se/sv/catalog/products/70323110/) | :green_heart: |
+
+# Tent suggestions
+| Description  | Price | Found at | Status | Extra info |
+| :----------- | :---- | :------- | :----: | :--------- |
+| Budda room  | USD 80 | [ebay](http://www.ebay.com/itm/5-SIZE-HYDROPONICS-GROW-TENT-GROW-ROOM-TENT-BOX-BUD-ROOM-0-6m-1m-1-2m-2-4m-2m-/251671832498?var=&hash=item3a98cf67b2:m:m9Xi1IULwCgLh2CUBnmv--g) | :green_heart: |  |
+| Homebox | USD 160 | [ebay](http://www.ebay.com/itm/Homebox-Ambient-Vista-Grow-Tent-Kit-Room-Reflective-PAR-Premium-Quality-Metal-/141865527153) | :blue_heart: | Very expensive but have a high "wife approval factor" |
