@@ -1,0 +1,1 @@
+[Hydroponics, Aeroponic and Aquaponic as Compared with Conventional Farming, _American Scientific Research Journal for Engineering, Technology, and Sciences (ASRJETS) (2017) Volume 27, No 1, pp 247-255_](asrjetsjournal.org/index.php/American_Scientific_Journal/article/download/2543/1028)
