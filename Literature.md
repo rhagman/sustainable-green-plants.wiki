@@ -1,4 +1,4 @@
-A good general place to start looking for information is on the [Wikipedia aeroponics](https://en.wikipedia.org/wiki/Aeroponics) page were you will find a lot of good general information and sources for future reading.
+A good general place to start looking for information is on the [Wikipedia aeroponics](https://en.wikipedia.org/wiki/Aeroponics) page, they have a lot of good information and sources for validation and future reading.
 
 ### Youtubers
 [JAeroCo](https://www.youtube.com/channel/UCxJC4JRtlIoxpO-2pNGEKGw)
