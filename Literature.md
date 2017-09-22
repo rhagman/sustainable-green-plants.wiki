@@ -1,6 +1,7 @@
 A good general place to start looking for information is on the [Wikipedia aeroponics](https://en.wikipedia.org/wiki/Aeroponics) page, they have a lot of good information and sources for validation and future reading.
 
 ### Youtubers
+[Jeb Gardener](https://www.youtube.com/channel/UC5zdi4KM3ewwfYMNo_KnU0A/featured)
 [JAeroCo](https://www.youtube.com/channel/UCxJC4JRtlIoxpO-2pNGEKGw)
 
 ### Papers
