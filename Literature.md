@@ -10,4 +10,6 @@ A good general place to start looking for information is on the [Wikipedia aerop
 
 [The impact of aeration on potato (Solanum tuberosumL.) minituber production under soilless conditions _academicjournals.org (2015) Vol. 14(11), pp 910-921, 18 March_](http://www.academicjournals.org/article/article1426864985_Mobini%20et%20al.pdf)
 
+[Use of aeroponics technique for potato (Solanum tuberosum) minitubers production in Kenya](http://www.academicjournals.org/article/article1379513341_Mbiyu%20et%20al.pdf)
+
 [Personal Food Computer: A new device for controlled-environment agriculture](https://dspace.mit.edu/bitstream/handle/1721.1/110010/PFC.pdf?sequence=1)
