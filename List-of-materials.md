@@ -60,6 +60,7 @@ The solenoid is used to control when and for how long the nozzles should spray t
 | PET straight push in fitting and screw nut (5 items) | USD 3 | [ebay](http://www.ebay.com/itm/Various-Pneumatic-Fittings-Air-Valve-Water-Hose-Tube-Pipe-Connector-Joiner-New-/222350504126?var=&hash=item33c51f70be) | :green_heart: |
 | PET hex lock nut | USD 5 (10 items) | [ebay](http://www.ebay.com/itm/1-4BSP-Female-Thread-Brass-Pipe-Fitting-Hex-Lock-Nut-10pcs-/252218810462?hash=item3ab969a05e:g:WKUAAOSwxp9W6PGI) | :green_heart: |
 | PET bushing | USD 3 (2 items) | [ebay](http://www.ebay.com/itm/2PCS-3-8-Male-1-4-Female-Bushing-Length-12mm-Brass-Pipe-Fitting-Connector-/322336269157?hash=item4b0cbd2365:g:FyEAAOSwA3dYM9RI) | :green_heart: |
+| Pressure tank | USD 45-80 (8-40L) | [ebay](http://www.ebay.com/itm/VAREM-LC-8-L-40-l-membrane-expansion-tank-for-drinking-water-Pressure-boiler-/301885804914?var=&epid=1430307717&hash=item4649cbd172:m:mEG69sLCteovcTojCwbNtvQ) | :blue_heart: | |
 
 ## Electronics
 | Description  | Price | Found at | Status | Extra info |
