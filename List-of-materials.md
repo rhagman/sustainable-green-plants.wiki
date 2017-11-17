@@ -22,12 +22,20 @@ This is the largest component of the HPA, so we'll break it down into smaller se
 ### Water pump
 There are a lot of different pumps that you can choose from. The important thing is that you pick one that is between 0.5-0.8MPa of pressure, runs on 12V, and that it turns itself of after reaching the target pressure. The type of pump suitable for this is the "High Pressure Diaphragm Water Self Priming Pump". Another aspect of the pump is the connector on which you attach the water tube.
 
-| Description  | Price | Found at | Status |
-| :----------- | :---- | :------- | :----: |
-| water pump | USD 15 | [ebay](http://www.ebay.com/itm/DC-12V-45W-0142-Motor-High-Pressure-Diaphragm-Water-Self-Priming-Pump-4L-Min-/400758361869?hash=item5d4f0f4f0d:g:VBYAAOSwEK9T6vwq&vxp=mtr) | :green_heart: |
-| water pump | USD 140 | [steam-brite](http://www.steam-brite.com/aquatec-water-pump-115v-mytee-c305-carpet-cleaning-machines-58elk120-ap120-58flc120-edic-g13761-58elk120-p-8841.html) | :blue_heart: |
-| tubing (12mm(1/2")) black | USD 1/m | [ebay](http://www.ebay.com/itm/Pneumatic-Push-In-Fittings-for-Air-Water-Hose-Tube-Stem-Equal-Connector-4-12mm-/191149151018?var=&hash=item0) | :green_heart: |
-| tubing (8mm(5/16")) black | USD 1/m | [ebay](http://www.ebay.com/itm/Pneumatic-Push-In-Fittings-for-Air-Water-Hose-Tube-Stem-Equal-Connector-4-12mm-/191149151018?var=&hash=item0) | :green_heart: |
+#### Connector style
+| Description  | Price | Shipping (swe) | Found at | Status |
+| :----------- | :---- | :------------- | :------- | :----: |
+| water pump | USD 19.8 | USD 0 | [ebay](https://www.ebay.com/itm/1-2-BSPP-Male-DC-12V-60W-Diaphragm-Self-Priming-Pump-with-Automatic-Switch-YD/231735012659?hash=item35f47bad33:g:oQkAAOSwYmZXFJe7) | :blue_heart: |
+| connector (6mm(1/4") | USD 3.99 | USD 0 | [ebay](https://www.ebay.com/itm/5-pcs-1-4-OD-Tube-1-2-BSP-Female-Elbow-Quick-Connector-RO-Fitting-ROFE-4-2-/292071244225?hash=item4400cd81c1:g:GGQAAOSwTM5Y3LCt) | :blue_heart: |
+
+#### Reducer style
+| Description  | Price | Shipping (swe) | Found at | Status |
+| :----------- | :---- | :------------- | :------- | :----: |
+| water pump | USD 8.94 | USD 5.42 | [ebay](http://www.ebay.com/itm/DC-12V-45W-0142-Motor-High-Pressure-Diaphragm-Water-Self-Priming-Pump-4L-Min-/400758361869?hash=item5d4f0f4f0d:g:VBYAAOSwEK9T6vwq&vxp=mtr) | :green_heart: |
+| tubing (12mm(1/2")) black | USD 0.99 | USD 0 | [ebay](http://www.ebay.com/itm/Pneumatic-Push-In-Fittings-for-Air-Water-Hose-Tube-Stem-Equal-Connector-4-12mm-/191149151018?var=&hash=item0) | :green_heart: |
+| reducer (12->8mm) | USD 1.69 | USD 0 | [ebay](https://www.ebay.com/itm/reducer-4mm-12mm-6-sizes-straight-push-in-pneumatic-tube-fitting-connector/271487074808?hash=item3f35e401f8) | :green_heart: |
+| tubing (8mm(5/16")) black | USD 0.99 | USD 0 | [ebay](http://www.ebay.com/itm/Pneumatic-Push-In-Fittings-for-Air-Water-Hose-Tube-Stem-Equal-Connector-4-12mm-/191149151018?var=&hash=item0) | :green_heart: |
+| reducer (8->6mm) | USD 0.99 | USD 0 | [ebay](https://www.ebay.com/itm/reducer-4mm-12mm-6-sizes-straight-push-in-pneumatic-tube-fitting-connector/271487074808?hash=item3f35e401f8) | :green_heart: |
 
 ### Tubing
 Searching for "Push Fit Tube Quick Connect 1/4" on ebay gives a huge amount of different connectors. The connectors and tubes will probably be kept to 1/2" and 1/4" and need to be able to hold at least 0.8MPa of pressure. Preferably, the brass items will be replaced with stainless steal to avoid impurities that can come with brass from china.
