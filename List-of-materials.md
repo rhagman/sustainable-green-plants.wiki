@@ -53,14 +53,20 @@ The solenoid is used to control when and for how long the nozzles should spray t
 | filter | USD 7 | [aliexpress](https://www.aliexpress.com/item/Water-purifier-Stainless-steel-mesh-Miniature-filter-for-1-4-Water-pipe-Filter-the-sediment-Water/32820307976.html?scm=1007.13409.42812.0&amp;pvid=4c8bb105-c043-4432-8629-ba13cc775796&amp;tpp=1) | :blue_heart: | smallest filter |
 
 ### Pressure vessel
+#### DIY PET bottle
 | Description  | Price | Found at | Status |
 | :----------- | :---- | :------- | :----: |
 | PET straight push in fitting | USD 2 (4 items) | [ebay](http://www.ebay.com/itm/401045944853) | :green_heart: |
 | PET elbow push in fitting | USD 5 (5 items) | [ebay](http://www.ebay.com/itm/5pc-Pneumatic-6mm-Tube-to-1-4-BSP-Male-Thread-Elbow-Connector-Push-In-Fitting-/282037876264?hash=item41aac47628) | :green_heart: |
 | PET straight push in fitting and screw nut (5 items) | USD 3 | [ebay](http://www.ebay.com/itm/Various-Pneumatic-Fittings-Air-Valve-Water-Hose-Tube-Pipe-Connector-Joiner-New-/222350504126?var=&hash=item33c51f70be) | :green_heart: |
 | PET hex lock nut | USD 5 (10 items) | [ebay](http://www.ebay.com/itm/1-4BSP-Female-Thread-Brass-Pipe-Fitting-Hex-Lock-Nut-10pcs-/252218810462?hash=item3ab969a05e:g:WKUAAOSwxp9W6PGI) | :green_heart: |
-| PET bushing | USD 3 (2 items) | [ebay](http://www.ebay.com/itm/2PCS-3-8-Male-1-4-Female-Bushing-Length-12mm-Brass-Pipe-Fitting-Connector-/322336269157?hash=item4b0cbd2365:g:FyEAAOSwA3dYM9RI) | :green_heart: |
-| Pressure tank | USD 45-80 (8-40L) | [ebay](http://www.ebay.com/itm/VAREM-LC-8-L-40-l-membrane-expansion-tank-for-drinking-water-Pressure-boiler-/301885804914?var=&epid=1430307717&hash=item4649cbd172:m:mEG69sLCteovcTojCwbNtvQ) | :blue_heart: | |
+| PET bushing | USD 3 (2 items) | [ebay](http://www.ebay.com/itm/2PCS-3-8-Male-1-4-Female-Bushing-Length-12mm-Brass-Pipe-Fitting-Connector-/322336269157?hash=item4b0cbd2365:g:FyEAAOSwA3dYM9RI) | :broken_heart: |
+
+#### VAREM
+| Description  | Price | Found at | Status |
+| :----------- | :---- | :------- | :----: |
+| Pressure tank | USD 45-80 (8-40L) | [ebay](http://www.ebay.com/itm/VAREM-LC-8-L-40-l-membrane-expansion-tank-for-drinking-water-Pressure-boiler-/301885804914?var=&epid=1430307717&hash=item4649cbd172:m:mEG69sLCteovcTojCwbNtvQ) | :green_heart: | |
+| Connector (6mm(1/4") | USD 3.5 | [ebay](https://www.ebay.com/itm/322166726012) | :green_heart: | |
 
 ## Electronics
 | Description  | Price | Found at | Status | Extra info |
