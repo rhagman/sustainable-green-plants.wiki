@@ -36,6 +36,7 @@ There are a lot of different pumps that you can choose from. The important thing
 | reducer (12->8mm) | USD 1.69 | USD 0 | [ebay](https://www.ebay.com/itm/reducer-4mm-12mm-6-sizes-straight-push-in-pneumatic-tube-fitting-connector/271487074808?hash=item3f35e401f8) | :green_heart: |
 | tubing (8mm(5/16")) black | USD 0.99 | USD 0 | [ebay](http://www.ebay.com/itm/Pneumatic-Push-In-Fittings-for-Air-Water-Hose-Tube-Stem-Equal-Connector-4-12mm-/191149151018?var=&hash=item0) | :green_heart: |
 | reducer (8->6mm) | USD 0.99 | USD 0 | [ebay](https://www.ebay.com/itm/reducer-4mm-12mm-6-sizes-straight-push-in-pneumatic-tube-fitting-connector/271487074808?hash=item3f35e401f8) | :green_heart: |
+| reducer (12->6mm) | USD 0.45 | - | [aliexpress](https://www.aliexpress.com/item/12mm-To-6mm-Tube-Fitting-Union-Straight-One-Touch-Coupling-Pneumatic-Push-Pipe-Fitting-Tube-Connector/32807461773.html) | :blue_heart: |
 
 ### Tubing
 Searching for "Push Fit Tube Quick Connect 1/4" on ebay gives a huge amount of different connectors. The connectors and tubes will probably be kept to 1/2" and 1/4" and need to be able to hold at least 0.8MPa of pressure. Preferably, the brass items will be replaced with stainless steal to avoid impurities that can come with brass from china.
