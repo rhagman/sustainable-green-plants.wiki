@@ -58,11 +58,11 @@ The solenoid is used to control when and for how long the nozzles should spray t
 | connectors and pressure gauge | USD 13 | [ebay](http://www.ebay.com/itm/Tap-Water-Pressure-Test-With-Oil-Pressure-Gauge-16MPa-For-Water-Purifiers-1-2-/251399603152?hash=item3a889583d0:g:-gYAAMXQlgtSpX2E) | :green_heart: | |
 | connectors and pressure gauge | USD 12 | [amazon](https://www.amazon.com/gp/product/B0124FAV6Q/ref=od_aui_detailpages02?ie=UTF8&psc=1) | :blue_heart: | |
 | bulkhead connector | USD 6 (10 items) | [ebay](http://www.ebay.com/itm/10PCS-Plastic-1-4-Bulkhead-Connector-Tube-Quick-connect-for-RO-Water-Filter-/272190409522?epid=692695491&hash=item3f5fd00b32:g:jSgAAOSwdIFXyYCb) | :green_heart: | |
-| filter | USD 3 | [aliexpress](https://www.aliexpress.com/item/2-Points-Quickly-Pick-Up-Micro-Filter-Water-Purifier-Front-Facing-Stainless-Steel-Wire-Mesh-Filter/32775776805.html) | :blue_heart: | |
+| filter | USD 3 | [aliexpress](https://www.aliexpress.com/item/2-Points-Quickly-Pick-Up-Micro-Filter-Water-Purifier-Front-Facing-Stainless-Steel-Wire-Mesh-Filter/32775776805.html) | :green_heart: | |
 | filter | USD 7 | [aliexpress](https://www.aliexpress.com/item/Water-purifier-Stainless-steel-mesh-Miniature-filter-for-1-4-Water-pipe-Filter-the-sediment-Water/32820307976.html?scm=1007.13409.42812.0&amp;pvid=4c8bb105-c043-4432-8629-ba13cc775796&amp;tpp=1) | :broken_heart: | Could not open the filter, expensive and big |
 
 ### Pressure vessel
-#### DIY PET bottle
+#### DIY PET bottle :broken_heart:
 | Description  | Price | Found at | Status |
 | :----------- | :---- | :------- | :----: |
 | PET straight push in fitting | USD 2 (4 items) | [ebay](http://www.ebay.com/itm/401045944853) | :green_heart: |
@@ -71,7 +71,7 @@ The solenoid is used to control when and for how long the nozzles should spray t
 | PET hex lock nut | USD 5 (10 items) | [ebay](http://www.ebay.com/itm/1-4BSP-Female-Thread-Brass-Pipe-Fitting-Hex-Lock-Nut-10pcs-/252218810462?hash=item3ab969a05e:g:WKUAAOSwxp9W6PGI) | :green_heart: |
 | PET bushing | USD 3 (2 items) | [ebay](http://www.ebay.com/itm/2PCS-3-8-Male-1-4-Female-Bushing-Length-12mm-Brass-Pipe-Fitting-Connector-/322336269157?hash=item4b0cbd2365:g:FyEAAOSwA3dYM9RI) | :broken_heart: |
 
-#### VAREM
+#### VAREM :green_heart:
 | Description  | Price | Found at | Status |
 | :----------- | :---- | :------- | :----: |
 | Pressure tank | USD 45-80 (8-40L) | [ebay](http://www.ebay.com/itm/VAREM-LC-8-L-40-l-membrane-expansion-tank-for-drinking-water-Pressure-boiler-/301885804914?var=&epid=1430307717&hash=item4649cbd172:m:mEG69sLCteovcTojCwbNtvQ) | :green_heart: | |
