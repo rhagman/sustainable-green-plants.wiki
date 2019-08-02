@@ -45,7 +45,7 @@ The solenoid is used to control when and for how long the nozzles should spray t
 
 | Description  | Price | Found at | Status | Extra info |
 | :----------- | :---- | :------- | :----: | :--------- |
-| solenoid valve | USD 5 | [ebay](http://www.ebay.com/itm/DC-12V-1-4-Inlet-Feed-Water-Quick-Connect-Solenoid-Valve-for-RO-Reverse-Osmosis-/131552412253?hash=item1ea122825d:g:6QsAAOSwDNdVnMke) | :green_heart: | |
+| solenoid valve 1/4" | USD 6 | [ebay](https://www.ebay.com/itm/1-4-12V-DC-Metal-Plastic-Electric-Solenoid-Valve-Potable-Water-DC-12V/153508480075?hash=item23bdd1844b:g:eRoAAOSwqYtc8PGJ) | :green_heart: | |
 | tubing (6mm(1/4")) white | USD 1/m | [ebay](http://www.ebay.com/itm/1-4-5m-Meters-15ft-Tube-Tubing-Hose-Pipe-for-RO-Water-Filter-System-white-PE-/131073862874?hash=item1e849c6cda:g:jgkAAOxy63FSsXiB) | :green_heart: | |
 | tubing (6mm(1/4")) black | USD 1/m | [ebay](http://www.ebay.com/itm/garden-patio-water-misting-cooling-system-sprinkler-nozzle-micro-irrigation-set/291518159407?hash=item43dfd61a2f) | :blue_heart: | |
 | tee connector (white) | USD 3 (10 items) | [ebay](http://www.ebay.com/itm/10pcs-1-4-Male-Tee-Union-Quick-Connector-Fitting-Water-Reverse-Osmosis-Filter-/182036099777?hash=item2a623272c1:g:zLoAAOSw3v5YtXT5) | :green_heart: | |
